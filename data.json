@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T18:27:15.111098+00:00",
-  "total_articles": 90,
+  "generated_at": "2026-11-30T23:03:41.117200+00:00",
+  "total_articles": 110,
   "categories": [
     {
       "id": "tech-ia",
       "name": "Tech & IA",
       "icon": "⚡",
       "color": "accent",
-      "count": 40
+      "count": 50
     },
     {
       "id": "marketing",
@@ -28,486 +28,860 @@
       "name": "Lifestyle & Comportamento",
       "icon": "✨",
       "color": "purple",
-      "count": 0
+      "count": 10
     }
   ],
   "featured": [
     {
-      "id": "12fbd4204ef3",
-      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-      "summary": "At over $300, the QuietOn are a pricey purchase.",
-      "date": "2026-11-29T18:00:00+00:00",
+      "id": "a4a3e7a334cc",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "date": "2026-11-30T22:40:40+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
     },
     {
-      "id": "6695eb5dbed9",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black F...",
-      "date": "2026-11-29T17:53:06+00:00",
+      "id": "a198f1e23fc0",
+      "title": "Positioning 101, the grand affiliate experiment, and the most cursed of CPMs",
+      "link": "https://www.hyperstudios.us/p/positioning-101-the-grand-affiliate",
+      "summary": "May all your Cyber Monday targets be hit",
+      "date": "2026-11-30T22:13:10+00:00",
+      "source": "Hyper Studios",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/d270a640-4d46-4850-8cac-d1afa4d67f13_2752x1548.jpeg"
+    },
+    {
+      "id": "c0c8a4da5aff",
+      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+      "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+      "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
+      "date": "2026-11-30T22:12:39+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30xp-collegeboard-zwpc/30xp-collegeboard-zwpc-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "a4f3a2a0f10d",
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]",
+      "date": "2026-11-30T21:58:49+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "e545988be383",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
-      "date": "2026-11-29T17:46:36+00:00",
+      "id": "9bf336f258f7",
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "link": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "summary": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised charging speeds. So, if you’re shopping for one, I’ll make it easy: get Ugre...",
+      "date": "2026-11-30T21:30:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nexodecable.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "bab4af795fd1",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-      "date": "2026-11-29T17:35:00+00:00",
+      "id": "470aaeef6fc3",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "date": "2026-11-30T21:17:40+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "cdb69e494df7",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as ...",
-      "date": "2026-11-29T17:14:57+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRG_VRH_GoPro_Site.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "30d9ff6709de",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "summary": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. ...",
-      "date": "2026-11-29T17:12:12+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25490123/matt_smith.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024"
     }
   ],
   "articles": [
     {
-      "id": "5c605fe64de2",
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-      "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "date": "2026-11-29T17:06:00+00:00",
+      "id": "3e026938319e",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "date": "2026-11-30T20:59:55+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
     },
     {
-      "id": "2e748451bf51",
-      "title": "Bonus: The One-Person Business Starter Pack",
-      "link": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter",
-      "summary": "Let’s spice black friday up a bit",
-      "date": "2026-11-29T16:52:02+00:00",
-      "source": "Dan Koe",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/8cec8aac-4dbb-4788-8a82-d59141fe05fb_1920x1080.jpeg"
-    },
-    {
-      "id": "bb688b0f02bc",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thou...",
-      "date": "2026-11-29T16:30:00+00:00",
+      "id": "d41547de30ea",
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. The...",
+      "date": "2026-11-30T20:38:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25591692/shokzopenrunpro2_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258164_MSI_Stealth_16_AI_Plus_CES_2026_ADiBeedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "036d5a980576",
-      "title": "Iran reportedly used Starlink in war with US",
-      "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to...",
-      "date": "2026-11-29T16:07:29+00:00",
+      "id": "43b535485f73",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI to...",
+      "date": "2026-11-30T20:32:52+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "79308f864da0",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "date": "2026-11-29T15:36:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
-    },
-    {
-      "id": "3a6dab8d81c1",
-      "title": "Saúde mental em alto-mar: empresa oferece academias, terapia e internet a funcionários embarcados",
-      "link": "https://exame.com/carreira/saude-mental-em-alto-mar-empresa-oferece-academias-terapia-e-internet-a-funcionarios-embarcados/",
-      "summary": "Com escala de 28 dias de trabalho e 28 de folga, Bram Offshore investe em benefícios de saúde e bem-estar para atrair e reter talentos no setor marítimo",
-      "date": "2026-11-29T15:17:05+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-08.54.08-1.jpeg"
-    },
-    {
-      "id": "037fd8a5c1aa",
-      "title": "The best Cyber Monday deals you can already shop",
-      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals a...",
-      "date": "2026-11-29T15:14:23+00:00",
+      "id": "44aae76f0922",
+      "title": "Get into vinyl for less with these Cyber Monday deals",
+      "link": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
+      "summary": "Listening to records is a hands-on experience, and the deals on Cyber Monday make it a great time to start your vinyl journey. Sure, many audiophiles will espouse on how much better analog is than digital — while conveniently forgetting that almost every record release now and for a few decades i...",
+      "date": "2026-11-30T20:30:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/audio-technica-lp120xusb-lifestyle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "bf421dc21c27",
-      "title": "The best gadgets to gift the readers in your life this holiday season",
-      "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
-      "date": "2026-11-29T15:04:15+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "c1379b7881c7",
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
-      "date": "2026-11-29T14:50:36+00:00",
+      "id": "33a5379bbb45",
+      "title": "The best Mac Mini deal during Cyber Monday isn’t on the M6 version",
+      "link": "https://www.theverge.com/gadgets/1046543/mac-mini-m4-pro-cyber-monday-deal-2026-sale",
+      "summary": "In a surprise twist, Best Buy is currently offering a doorbuster deal for Apple’s last-gen Mac Mini with the M4 Pro processor, 24GB of memory, and 512GB of storage. Originally $1,599.99, it’s now on sale for $1,099.99 for the rest of Cyber Monday, beating other retailers — even Apple’s own refurb...",
+      "date": "2026-11-30T20:30:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23470740/jtuohy_220509_5218_0007.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25717370/DSC_1249.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "7ecc8b44585d",
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At t...",
-      "date": "2026-11-29T14:15:00+00:00",
+      "id": "d0da83a2f64b",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "date": "2026-11-30T20:09:28+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+    },
+    {
+      "id": "09bc2a2cca93",
+      "title": "Como fica a briga contra o rebaixamento na última rodada do Brasileirão? Veja cenários",
+      "link": "https://exame.com/esporte/como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileirao-veja-cenarios/",
+      "summary": "Internacional, Grêmio e Botafogo chegam pressionados à rodada final; Mirassol e Corinthians também têm risco matemático de queda",
+      "date": "2026-11-30T19:41:55+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "aea76a802f51",
+      "title": "Novorizontino renova com Enderson Moreira para a temporada 2027",
+      "link": "https://exame.com/esporte/novorizontino-renova-com-enderson-moreira-para-a-temporada-2027/",
+      "summary": "Técnico comandou o clube no título inédito da Série B e no primeiro acesso à elite nacional; novo vínculo vai até o fim do próximo ano",
+      "date": "2026-11-30T19:41:42+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/11/enderson-moreira.jpeg"
+    },
+    {
+      "id": "6815e27c402d",
+      "title": "Gerdau tira dinheiro do crescimento e põe R$ 3 bilhões para manter usinas funcionando",
+      "link": "https://exame.com/invest/mercados/gerdau-tira-dinheiro-do-crescimento-e-poe-r-3-bilhoes-para-manter-usinas-funcionando/",
+      "summary": "Plano de 2027 soma R$ 4,2 bilhões, e projetos de crescimento perdem R$ 800 milhões",
+      "date": "2026-11-30T19:34:47+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "b88823a0a86b",
+      "title": "Bolsonaro apresenta melhora clínica, mas segue sem previsão de alta, diz hospital",
+      "link": "https://exame.com/brasil/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta-diz-hospital/",
+      "summary": "Ex-presidente está internado na UTI desde 21 de novembro",
+      "date": "2026-11-30T19:23:45+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "0d374c4c4b32",
+      "title": "Lula oficializa escolha de Alckmin para comandar Ministério da Segurança Pública",
+      "link": "https://exame.com/brasil/lula-oficializa-escolha-de-alckmin-para-comandar-ministerio-da-seguranca-publica/",
+      "summary": "Vice-presidente já havia sinalizado que aceitaria nova atribuição; pasta ainda será criada",
+      "date": "2026-11-30T19:21:58+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "8a83ee4e097a",
+      "title": "Remédios para dormir e ansiedade podem prejudicar o cérebro de idosos; entenda",
+      "link": "https://exame.com/ciencia/remedios-para-dormir-e-ansiedade-podem-prejudicar-o-cerebro-de-idosos-entenda/",
+      "summary": "Quase um em cada três adultos com 65 anos ou mais e distúrbios cognitivos utiliza medicamentos que podem agravar problemas de memória e raciocínio",
+      "date": "2026-11-30T19:20:03+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "6f2c17bc1cf1",
+      "title": "My favorite Govee lamps are more than 30 percent off today",
+      "link": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+      "summary": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, which matches its best price to date....",
+      "date": "2026-11-30T19:15:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/OutIn-Fino-Portable-Electric-Coffee-Grinder-Lifestyle-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/Govee-Table-Lamp-2-Lifestyle-Image-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "5fcb809749ee",
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
-      "date": "2026-11-29T14:00:00+00:00",
+      "id": "092bbe8260f2",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "date": "2026-11-30T19:14:57+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "40804f63a9e1",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competiti...",
+      "date": "2026-11-30T19:14:07+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "0d2c35d5924f",
-      "title": "Espanha entre a direita e a esquerda: imigração e crise da moradia acirram disputa eleitoral",
-      "link": "https://exame.com/mundo/espanha-entre-a-direita-e-a-esquerda-imigracao-e-crise-da-moradia-acirram-disputa-eleitoral/",
-      "summary": "A pressão sobre os preços dos aluguéis e as diferentes políticas migratórias podem influenciar a decisão dos espanhóis nas urnas, enquanto os interesses de gigantes como Santander e Telefónica podem preservar as relações com o Brasil",
-      "date": "2026-11-29T13:59:34+00:00",
+      "id": "faedbe147325",
+      "title": "Apple Music Replay 2026 já está disponível e com novidades; Veja como conferir sua retrospectiva",
+      "link": "https://exame.com/pop/apple-music-replay-2026-ja-esta-disponivel-e-com-novidades-veja-como-conferir-sua-retrospectiva/",
+      "summary": "A retrospectiva reúne os destaques de janeiro a novembro e pode ser compartilhada nas redes sociais como imagem ou vídeo",
+      "date": "2026-11-30T19:12:11+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "a14699f3f6bd",
-      "title": "Grupo familiar do Piauí, com 67 anos, investe R$ 100 milhões em farmácia gigante e supermercado",
-      "link": "https://exame.com/negocios/grupo-familiar-do-piaui-com-67-anos-investe-r-100-milhoes-em-farmacia-gigante-e-supermercado/",
-      "summary": "Com 67 anos de história, o Grupo Toureiro inaugurou em Parnaíba um complexo de 26.400 metros quadrados com supermercado, farmácia, rodoviária e praça de alimentação. O grupo já estuda levar o modelo a outras cidades.",
-      "date": "2026-11-29T13:45:57+00:00",
+      "id": "1084695887f4",
+      "title": "Medidas fiscais serão discutidas em reunião no Planalto, dizem líderes do governo e do PT na Câmara",
+      "link": "https://exame.com/brasil/medidas-fiscais-serao-discutidas-em-reuniao-no-planalto-dizem-lideres-do-governo-e-do-pt-na-camara/",
+      "summary": "Área econômica prepara PEC, mas estuda dividir proposta em mais de um texto; PT também vai apresentar projetos da bancada",
+      "date": "2026-11-30T19:10:51+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "98007d04339b",
-      "title": "Ex-jogador de Grêmio e Botafogo-SP tem lesão cerebral irreversível após parada cardiorrespiratória",
-      "link": "https://exame.com/esporte/ex-jogador-de-gremio-e-botafogo-sp-tem-lesao-cerebral-irreversivel-apos-parada-cardiorrespiratoria/",
-      "summary": "Família do ex-jogador atualizou seu estado de saúde neste sábado, 28; atleta sofreu parada cardiorrespiratória durante um treino do Mixto-MT, em setembro, e permanece em coma persistente",
-      "date": "2026-11-29T13:15:20+00:00",
+      "id": "2933d8a41da8",
+      "title": "Magalu sobe 127% em novembro e lidera virada do Ibovespa; veja altas e quedas do mês",
+      "link": "https://exame.com/invest/mercados/magalu-sobe-127-em-novembro-e-lidera-virada-do-ibovespa-veja-altas-e-quedas-do-mes/",
+      "summary": "Após tombo da eleição, 65 de 76 ações do Ibovespa sobem em novembro; veja lista",
+      "date": "2026-11-30T19:09:43+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "3e1f23355efe",
-      "title": "Eleições na Espanha: o que um novo presidente de governo pode mudar para o Brasil e União Europeia",
-      "link": "https://exame.com/mundo/eleicoes-na-espanha-o-que-um-novo-presidente-pode-mudar-para-o-brasil-e-a-uniao-europeia/",
-      "summary": "Uma eventual aliança entre o Partido Popular (PP) e o Vox pode endurecer as políticas de imigração e gerar divergências nas relações comerciais com o Mercosul, avalia analista político espanhol",
-      "date": "2026-11-29T13:11:12+00:00",
+      "id": "42d0a3ccfc78",
+      "title": "Fim da 6x1: governo vai publicar novas portarias nesta semana, que incluem regras para telemarketing",
+      "link": "https://exame.com/brasil/fim-da-6x1-governo-vai-publicar-novas-portarias-nesta-semana-que-incluem-regras-para-telemarketing/",
+      "summary": "Medidas devem orientar empresas sobre a distribuição dos dias de trabalho e descanso; telemarketing terá regras específicas",
+      "date": "2026-11-30T19:05:06+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "816cb8a8bc14",
-      "title": "Com empresas e candidatos usando IA, o que muda no processo seletivo?",
-      "link": "https://exame.com/bussola/com-empresas-e-candidatos-usando-ia-o-que-muda-no-processo-seletivo/",
-      "summary": "Com a adoção da inteligência artificial por candidatos e empresas, a transparência e o julgamento humano ganham relevância nas contratações",
-      "date": "2026-11-29T13:00:37+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "f88037effef6",
-      "title": "Prédio da Telesp é um dos 69 retrofits de um país com 11,4 milhões de imóveis vagos",
-      "link": "https://exame.com/mercado-imobiliario/predio-da-telesp-e-um-dos-69-retrofits-de-um-pais-com-114-milhoes-de-imoveis-vagos/",
-      "summary": "Estudo da Brain com o Santander aponta passivos da obra e burocracia como entraves; no Centro de SP, a Metaforma financiou o Basílio 177 com FII e CRI",
-      "date": "2026-11-29T13:00:21+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/11/basilio177_antes_depois.jpg"
-    },
-    {
-      "id": "076593c693c9",
-      "title": "Aposentadoria do INSS: veja o que muda nas regras a partir de 2027",
-      "link": "https://exame.com/brasil/aposentadoria-do-inss-veja-o-que-muda-nas-regras-a-partir-de-2027/",
-      "summary": "Exigências de idade mínima e pontuação aumentam para quem já contribuía antes da Reforma da Previdência; mudanças entram em vigor em 1º de janeiro e afetam duas regras de transição",
-      "date": "2026-11-29T12:40:54+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "2c1aa7f233a1",
-      "title": "A.I. Is His Wingman",
-      "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
-      "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
-      "date": "2026-11-29T12:16:33+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "532bd8d2ea3f",
-      "title": "Enade 2026: tudo o que você precisa saber sobre a prova de avaliação do ensino superior",
-      "link": "https://exame.com/brasil/enade-2026-tudo-o-que-voce-precisa-saber-sobre-a-prova-de-avaliacao-do-ensino-superior/",
-      "summary": "Exame é obrigatório para estudantes concluintes de cursos de bacharelado e tecnologia; na UEM, 499 alunos de 16 graduações participam da avaliação",
-      "date": "2026-11-29T12:12:12+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "50ccf75b28d9",
-      "title": "Mercedes reage a bombardeio chinês com cinco lançamentos",
-      "link": "https://exame.com/casual/mercedes-reage-a-bombardeio-chines-com-cinco-lancamentos/",
-      "summary": "Nova oferta vai de sedãs compactos e presidenciais a SUVs, passando por elétricos e esportivos",
-      "date": "2026-11-29T12:02:28+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "44e418811cb2",
-      "title": "Why Gen Z really loves their spices",
-      "link": "https://www.morningbrew.com/stories/why-gen-z-really-loves-their-spices?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "Younger Americans are enhancing their culinary creations with spicy seasonings...",
-      "date": "2026-11-29T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=365;0;364;0/https://storage.morningbrew.com/image/2026-11-24/image-be50089c3a84831964808e4118784e9ebdf9b5be-7000x4667-jpg/MBD-SundaySpecial-CookingBrew-GenZ-1126.jpg"
-    },
-    {
-      "id": "62b34a5af6ce",
-      "title": "How AI has upended recipe blogging",
-      "link": "https://www.morningbrew.com/stories/how-ai-has-upended-recipe-blogging?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "AI is wreaking havoc in the kitchen...",
-      "date": "2026-11-29T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=50;0;50;0/https://storage.morningbrew.com/image/2026-11-24/image-3528fd5432434549a9ecade840a9e64e14b86761-960x640-jpg/MBD-SundaySpecial-CookingBrew-AI-1126.jpg"
-    },
-    {
-      "id": "92263e511f39",
-      "title": "What’s on the menu for 2027?",
-      "link": "https://www.morningbrew.com/stories/whats-on-the-menu-for-2027?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "The food trends we’ll all be chasing next year...",
-      "date": "2026-11-29T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=235;0;235;0/https://storage.morningbrew.com/image/2026-11-24/image-601d13df761a83d15645d36d9c8dce65ac62e35f-4498x3000-jpg/MBD-SundaySpecial-CookingBrew-Menu2027-1126.jpg"
-    },
-    {
-      "id": "fea3fd919fcc",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "date": "2026-11-28T22:28:01+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "c495ccc444e7",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "date": "2026-11-28T20:45:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
-    },
-    {
-      "id": "a9984acf87fa",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "date": "2026-11-28T17:46:47+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "cb0900b7f8db",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "date": "2026-11-28T16:43:39+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "f4cc48adf737",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "date": "2026-11-28T14:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "3e64c108520b",
-      "title": "US roads have a ‘big’ problem",
-      "link": "https://www.morningbrew.com/stories/us-roads-have-a-big-problem?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "Bigger vehicles tend to produce more emissions, contribute to road deterioration, and limit street parking capacity.",
-      "date": "2026-11-28T05:49:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=277;0;276;0/https://storage.morningbrew.com/image/2026-11-21/image-450be39eb3b1e1aa1b3b8237b0bde9953a6df98a-5315x3543-jpg/SmallAndLargeCarInNottingHill"
-    }
-  ],
-  "all_articles": [
-    {
-      "id": "12fbd4204ef3",
-      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-      "summary": "At over $300, the QuietOn are a pricey purchase.",
-      "date": "2026-11-29T18:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "6695eb5dbed9",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black F...",
-      "date": "2026-11-29T17:53:06+00:00",
+      "id": "a58d8075fb42",
+      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "summary": "If you’re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling ...",
+      "date": "2026-11-30T19:00:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0093_fe9169.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "e545988be383",
       "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
       "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
       "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
-      "date": "2026-11-29T17:46:36+00:00",
+      "date": "2026-11-30T18:50:02+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "bab4af795fd1",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-      "date": "2026-11-29T17:35:00+00:00",
+      "id": "b402443129d6",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "date": "2026-11-30T17:28:24+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762"
+    },
+    {
+      "id": "82471296b9ca",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "date": "2026-11-30T17:00:00+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
     },
     {
-      "id": "cdb69e494df7",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as ...",
-      "date": "2026-11-29T17:14:57+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRG_VRH_GoPro_Site.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "30d9ff6709de",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "summary": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. ...",
-      "date": "2026-11-29T17:12:12+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25490123/matt_smith.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "5c605fe64de2",
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-      "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "date": "2026-11-29T17:06:00+00:00",
+      "id": "8e5640c2fb2d",
+      "title": "Google backtracks on controversial AI training policy",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "date": "2026-11-30T16:44:41+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
+    },
+    {
+      "id": "318d0cef4dab",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "date": "2026-11-30T16:15:45+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "6b2113cb07a7",
+      "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+      "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+      "summary": "The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.",
+      "date": "2026-11-30T16:08:48+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30BIZ-NVIDIA-1-zfvg/30BIZ-NVIDIA-1-zfvg-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "f4003c65f58e",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "link": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "date": "2026-11-30T16:05:58+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "d0677e5eab7d",
+      "title": "Why A.I. Is Pitting Schools Against Google",
+      "link": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
+      "summary": "A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.",
+      "date": "2026-11-30T15:11:32+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30daily-google-classroom-thfk/30daily-google-classroom-thfk-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "f4eb72ba45f8",
+      "title": "AEO content strategy: How we brief writers differently",
+      "link": "https://blog.hubspot.com/marketing/aeo-content-strategy",
+      "summary": "An AEO content strategy is a plan for creating content that answer engines like ChatGPT and Google AI Overviews can find, understand, and easily cite. At HubSpot, our briefs now include section-by-section outlines, defined entities, and an answer-first structure, built from visibility data in Hub...",
+      "date": "2026-11-30T14:30:02+00:00",
+      "source": "HubSpot Blog",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://no-cache.hubspot.com/cta/default/53/07e52e2e-2c66-4776-81a2-d2fc00199367.png"
+    },
+    {
+      "id": "c6f3fe0cc09f",
+      "title": "Agentic Commerce and Cart Construction",
+      "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
+      "date": "2026-11-30T11:00:00+00:00",
+      "source": "Stratechery",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2019/02/Screen-Shot-2019-02-07-at-8.32.53-PM.png?resize=1024%2C306&#038;ssl=1"
+    }
+  ],
+  "all_articles": [
+    {
+      "id": "a4a3e7a334cc",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "date": "2026-11-30T22:40:40+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "a198f1e23fc0",
+      "title": "Positioning 101, the grand affiliate experiment, and the most cursed of CPMs",
+      "link": "https://www.hyperstudios.us/p/positioning-101-the-grand-affiliate",
+      "summary": "May all your Cyber Monday targets be hit",
+      "date": "2026-11-30T22:13:10+00:00",
+      "source": "Hyper Studios",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/d270a640-4d46-4850-8cac-d1afa4d67f13_2752x1548.jpeg"
+    },
+    {
+      "id": "c0c8a4da5aff",
+      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+      "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+      "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
+      "date": "2026-11-30T22:12:39+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30xp-collegeboard-zwpc/30xp-collegeboard-zwpc-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "a4f3a2a0f10d",
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]",
+      "date": "2026-11-30T21:58:49+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "9bf336f258f7",
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "link": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "summary": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised charging speeds. So, if you’re shopping for one, I’ll make it easy: get Ugre...",
+      "date": "2026-11-30T21:30:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nexodecable.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "470aaeef6fc3",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "date": "2026-11-30T21:17:40+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024"
+    },
+    {
+      "id": "3e026938319e",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "date": "2026-11-30T20:59:55+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "d41547de30ea",
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. The...",
+      "date": "2026-11-30T20:38:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258164_MSI_Stealth_16_AI_Plus_CES_2026_ADiBeedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "43b535485f73",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI to...",
+      "date": "2026-11-30T20:32:52+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "44aae76f0922",
+      "title": "Get into vinyl for less with these Cyber Monday deals",
+      "link": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
+      "summary": "Listening to records is a hands-on experience, and the deals on Cyber Monday make it a great time to start your vinyl journey. Sure, many audiophiles will espouse on how much better analog is than digital — while conveniently forgetting that almost every record release now and for a few decades i...",
+      "date": "2026-11-30T20:30:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/audio-technica-lp120xusb-lifestyle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "33a5379bbb45",
+      "title": "The best Mac Mini deal during Cyber Monday isn’t on the M6 version",
+      "link": "https://www.theverge.com/gadgets/1046543/mac-mini-m4-pro-cyber-monday-deal-2026-sale",
+      "summary": "In a surprise twist, Best Buy is currently offering a doorbuster deal for Apple’s last-gen Mac Mini with the M4 Pro processor, 24GB of memory, and 512GB of storage. Originally $1,599.99, it’s now on sale for $1,099.99 for the rest of Cyber Monday, beating other retailers — even Apple’s own refurb...",
+      "date": "2026-11-30T20:30:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25717370/DSC_1249.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "d0da83a2f64b",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "date": "2026-11-30T20:09:28+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+    },
+    {
+      "id": "09bc2a2cca93",
+      "title": "Como fica a briga contra o rebaixamento na última rodada do Brasileirão? Veja cenários",
+      "link": "https://exame.com/esporte/como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileirao-veja-cenarios/",
+      "summary": "Internacional, Grêmio e Botafogo chegam pressionados à rodada final; Mirassol e Corinthians também têm risco matemático de queda",
+      "date": "2026-11-30T19:41:55+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "aea76a802f51",
+      "title": "Novorizontino renova com Enderson Moreira para a temporada 2027",
+      "link": "https://exame.com/esporte/novorizontino-renova-com-enderson-moreira-para-a-temporada-2027/",
+      "summary": "Técnico comandou o clube no título inédito da Série B e no primeiro acesso à elite nacional; novo vínculo vai até o fim do próximo ano",
+      "date": "2026-11-30T19:41:42+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/11/enderson-moreira.jpeg"
+    },
+    {
+      "id": "6815e27c402d",
+      "title": "Gerdau tira dinheiro do crescimento e põe R$ 3 bilhões para manter usinas funcionando",
+      "link": "https://exame.com/invest/mercados/gerdau-tira-dinheiro-do-crescimento-e-poe-r-3-bilhoes-para-manter-usinas-funcionando/",
+      "summary": "Plano de 2027 soma R$ 4,2 bilhões, e projetos de crescimento perdem R$ 800 milhões",
+      "date": "2026-11-30T19:34:47+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "b88823a0a86b",
+      "title": "Bolsonaro apresenta melhora clínica, mas segue sem previsão de alta, diz hospital",
+      "link": "https://exame.com/brasil/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta-diz-hospital/",
+      "summary": "Ex-presidente está internado na UTI desde 21 de novembro",
+      "date": "2026-11-30T19:23:45+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "0d374c4c4b32",
+      "title": "Lula oficializa escolha de Alckmin para comandar Ministério da Segurança Pública",
+      "link": "https://exame.com/brasil/lula-oficializa-escolha-de-alckmin-para-comandar-ministerio-da-seguranca-publica/",
+      "summary": "Vice-presidente já havia sinalizado que aceitaria nova atribuição; pasta ainda será criada",
+      "date": "2026-11-30T19:21:58+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "8a83ee4e097a",
+      "title": "Remédios para dormir e ansiedade podem prejudicar o cérebro de idosos; entenda",
+      "link": "https://exame.com/ciencia/remedios-para-dormir-e-ansiedade-podem-prejudicar-o-cerebro-de-idosos-entenda/",
+      "summary": "Quase um em cada três adultos com 65 anos ou mais e distúrbios cognitivos utiliza medicamentos que podem agravar problemas de memória e raciocínio",
+      "date": "2026-11-30T19:20:03+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "6f2c17bc1cf1",
+      "title": "My favorite Govee lamps are more than 30 percent off today",
+      "link": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+      "summary": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, which matches its best price to date....",
+      "date": "2026-11-30T19:15:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/Govee-Table-Lamp-2-Lifestyle-Image-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "092bbe8260f2",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "date": "2026-11-30T19:14:57+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "40804f63a9e1",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competiti...",
+      "date": "2026-11-30T19:14:07+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "faedbe147325",
+      "title": "Apple Music Replay 2026 já está disponível e com novidades; Veja como conferir sua retrospectiva",
+      "link": "https://exame.com/pop/apple-music-replay-2026-ja-esta-disponivel-e-com-novidades-veja-como-conferir-sua-retrospectiva/",
+      "summary": "A retrospectiva reúne os destaques de janeiro a novembro e pode ser compartilhada nas redes sociais como imagem ou vídeo",
+      "date": "2026-11-30T19:12:11+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "1084695887f4",
+      "title": "Medidas fiscais serão discutidas em reunião no Planalto, dizem líderes do governo e do PT na Câmara",
+      "link": "https://exame.com/brasil/medidas-fiscais-serao-discutidas-em-reuniao-no-planalto-dizem-lideres-do-governo-e-do-pt-na-camara/",
+      "summary": "Área econômica prepara PEC, mas estuda dividir proposta em mais de um texto; PT também vai apresentar projetos da bancada",
+      "date": "2026-11-30T19:10:51+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "2933d8a41da8",
+      "title": "Magalu sobe 127% em novembro e lidera virada do Ibovespa; veja altas e quedas do mês",
+      "link": "https://exame.com/invest/mercados/magalu-sobe-127-em-novembro-e-lidera-virada-do-ibovespa-veja-altas-e-quedas-do-mes/",
+      "summary": "Após tombo da eleição, 65 de 76 ações do Ibovespa sobem em novembro; veja lista",
+      "date": "2026-11-30T19:09:43+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "42d0a3ccfc78",
+      "title": "Fim da 6x1: governo vai publicar novas portarias nesta semana, que incluem regras para telemarketing",
+      "link": "https://exame.com/brasil/fim-da-6x1-governo-vai-publicar-novas-portarias-nesta-semana-que-incluem-regras-para-telemarketing/",
+      "summary": "Medidas devem orientar empresas sobre a distribuição dos dias de trabalho e descanso; telemarketing terá regras específicas",
+      "date": "2026-11-30T19:05:06+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "a58d8075fb42",
+      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "summary": "If you’re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling ...",
+      "date": "2026-11-30T19:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0093_fe9169.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "e545988be383",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
+      "date": "2026-11-30T18:50:02+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "b402443129d6",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "date": "2026-11-30T17:28:24+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762"
+    },
+    {
+      "id": "82471296b9ca",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "date": "2026-11-30T17:00:00+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "8e5640c2fb2d",
+      "title": "Google backtracks on controversial AI training policy",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "date": "2026-11-30T16:44:41+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "318d0cef4dab",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "date": "2026-11-30T16:15:45+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "6b2113cb07a7",
+      "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+      "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+      "summary": "The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.",
+      "date": "2026-11-30T16:08:48+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30BIZ-NVIDIA-1-zfvg/30BIZ-NVIDIA-1-zfvg-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "f4003c65f58e",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "link": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "date": "2026-11-30T16:05:58+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "d0677e5eab7d",
+      "title": "Why A.I. Is Pitting Schools Against Google",
+      "link": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
+      "summary": "A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.",
+      "date": "2026-11-30T15:11:32+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30daily-google-classroom-thfk/30daily-google-classroom-thfk-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "f4eb72ba45f8",
+      "title": "AEO content strategy: How we brief writers differently",
+      "link": "https://blog.hubspot.com/marketing/aeo-content-strategy",
+      "summary": "An AEO content strategy is a plan for creating content that answer engines like ChatGPT and Google AI Overviews can find, understand, and easily cite. At HubSpot, our briefs now include section-by-section outlines, defined entities, and an answer-first structure, built from visibility data in Hub...",
+      "date": "2026-11-30T14:30:02+00:00",
+      "source": "HubSpot Blog",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://no-cache.hubspot.com/cta/default/53/07e52e2e-2c66-4776-81a2-d2fc00199367.png"
+    },
+    {
+      "id": "c6f3fe0cc09f",
+      "title": "Agentic Commerce and Cart Construction",
+      "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
+      "date": "2026-11-30T11:00:00+00:00",
+      "source": "Stratechery",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2019/02/Screen-Shot-2019-02-07-at-8.32.53-PM.png?resize=1024%2C306&#038;ssl=1"
+    },
+    {
+      "id": "99b7b0b4423c",
+      "title": "Encryption may be AI's next math target",
+      "link": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target",
+      "summary": "PLUS: Let Claude check and fix your code before it ships",
+      "date": "2026-11-30T11:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ce82f1ee-aeeb-45ec-ba2a-d7ca8c99230e/Cryptography_Breach__Cracked_Digital_Lock.png"
+    },
+    {
+      "id": "253bd3430bcf",
+      "title": "Americans navigate a tricky holiday shopping season",
+      "link": "https://www.morningbrew.com/stories/americans-navigate-a-tricky-holiday-shopping-season?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "Americans still love consuming, but economic difficulties mean many are adjusting their approach to holiday shopping this year.",
+      "date": "2026-11-30T07:21:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=267;0;266;0/https://storage.morningbrew.com/image/2026-11-30/image-adbc14bdc88f580566b8a7350aa4b95cf86bfd1a-4900x3289-jpg/BlackFridayGalleria"
+    },
+    {
+      "id": "499448bdb16a",
+      "title": "Uncle Sam wants data centers on Army bases",
+      "link": "https://www.morningbrew.com/stories/uncle-sam-wants-data-centers-on-army-bases?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "The Army announced it would be willing to lease land at some of its military bases to companies interested in building data centers and power plants (or, preferably, a combination of both).",
+      "date": "2026-11-30T07:19:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=232;0;232;0/https://storage.morningbrew.com/image/2026-11-30/image-957491838a190480ccc257b55eb1502b38c61b22-4441x2962-jpg/U.S.ArmysDugwayProvingGroundsLaboratoryForTestingBiologicalAndChemicalWeapons"
+    },
+    {
+      "id": "2c1aa7f233a1",
+      "title": "A.I. Is His Wingman",
+      "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
+      "date": "2026-11-30T02:41:43+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "416fd7335d22",
+      "title": "your reputation only takes seconds to destroy",
+      "link": "https://hotsmartrich.com/p/your-reputation-only-takes-seconds-to-destroy",
+      "summary": "and a lifetime to build",
+      "date": "2026-11-30T01:00:00+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ab798778-26a2-4ec0-b92b-3cfcdcb960c2/Copy_of_Consumer_News_-_Hot_Smart_Rich_-_Maggie_Sellers_Reum_-_November_22_20261130_003218_0000.png"
     },
     {
       "id": "2e748451bf51",
@@ -519,215 +893,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/8cec8aac-4dbb-4788-8a82-d59141fe05fb_1920x1080.jpeg"
-    },
-    {
-      "id": "bb688b0f02bc",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thou...",
-      "date": "2026-11-29T16:30:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25591692/shokzopenrunpro2_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "036d5a980576",
-      "title": "Iran reportedly used Starlink in war with US",
-      "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to...",
-      "date": "2026-11-29T16:07:29+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "79308f864da0",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "date": "2026-11-29T15:36:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
-    },
-    {
-      "id": "3a6dab8d81c1",
-      "title": "Saúde mental em alto-mar: empresa oferece academias, terapia e internet a funcionários embarcados",
-      "link": "https://exame.com/carreira/saude-mental-em-alto-mar-empresa-oferece-academias-terapia-e-internet-a-funcionarios-embarcados/",
-      "summary": "Com escala de 28 dias de trabalho e 28 de folga, Bram Offshore investe em benefícios de saúde e bem-estar para atrair e reter talentos no setor marítimo",
-      "date": "2026-11-29T15:17:05+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-08.54.08-1.jpeg"
-    },
-    {
-      "id": "037fd8a5c1aa",
-      "title": "The best Cyber Monday deals you can already shop",
-      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals a...",
-      "date": "2026-11-29T15:14:23+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "bf421dc21c27",
-      "title": "The best gadgets to gift the readers in your life this holiday season",
-      "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
-      "date": "2026-11-29T15:04:15+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "c1379b7881c7",
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
-      "date": "2026-11-29T14:50:36+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23470740/jtuohy_220509_5218_0007.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "7ecc8b44585d",
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At t...",
-      "date": "2026-11-29T14:15:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/OutIn-Fino-Portable-Electric-Coffee-Grinder-Lifestyle-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "5fcb809749ee",
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
-      "date": "2026-11-29T14:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "0d2c35d5924f",
-      "title": "Espanha entre a direita e a esquerda: imigração e crise da moradia acirram disputa eleitoral",
-      "link": "https://exame.com/mundo/espanha-entre-a-direita-e-a-esquerda-imigracao-e-crise-da-moradia-acirram-disputa-eleitoral/",
-      "summary": "A pressão sobre os preços dos aluguéis e as diferentes políticas migratórias podem influenciar a decisão dos espanhóis nas urnas, enquanto os interesses de gigantes como Santander e Telefónica podem preservar as relações com o Brasil",
-      "date": "2026-11-29T13:59:34+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "a14699f3f6bd",
-      "title": "Grupo familiar do Piauí, com 67 anos, investe R$ 100 milhões em farmácia gigante e supermercado",
-      "link": "https://exame.com/negocios/grupo-familiar-do-piaui-com-67-anos-investe-r-100-milhoes-em-farmacia-gigante-e-supermercado/",
-      "summary": "Com 67 anos de história, o Grupo Toureiro inaugurou em Parnaíba um complexo de 26.400 metros quadrados com supermercado, farmácia, rodoviária e praça de alimentação. O grupo já estuda levar o modelo a outras cidades.",
-      "date": "2026-11-29T13:45:57+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "98007d04339b",
-      "title": "Ex-jogador de Grêmio e Botafogo-SP tem lesão cerebral irreversível após parada cardiorrespiratória",
-      "link": "https://exame.com/esporte/ex-jogador-de-gremio-e-botafogo-sp-tem-lesao-cerebral-irreversivel-apos-parada-cardiorrespiratoria/",
-      "summary": "Família do ex-jogador atualizou seu estado de saúde neste sábado, 28; atleta sofreu parada cardiorrespiratória durante um treino do Mixto-MT, em setembro, e permanece em coma persistente",
-      "date": "2026-11-29T13:15:20+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "3e1f23355efe",
-      "title": "Eleições na Espanha: o que um novo presidente de governo pode mudar para o Brasil e União Europeia",
-      "link": "https://exame.com/mundo/eleicoes-na-espanha-o-que-um-novo-presidente-pode-mudar-para-o-brasil-e-a-uniao-europeia/",
-      "summary": "Uma eventual aliança entre o Partido Popular (PP) e o Vox pode endurecer as políticas de imigração e gerar divergências nas relações comerciais com o Mercosul, avalia analista político espanhol",
-      "date": "2026-11-29T13:11:12+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "816cb8a8bc14",
-      "title": "Com empresas e candidatos usando IA, o que muda no processo seletivo?",
-      "link": "https://exame.com/bussola/com-empresas-e-candidatos-usando-ia-o-que-muda-no-processo-seletivo/",
-      "summary": "Com a adoção da inteligência artificial por candidatos e empresas, a transparência e o julgamento humano ganham relevância nas contratações",
-      "date": "2026-11-29T13:00:37+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "f88037effef6",
-      "title": "Prédio da Telesp é um dos 69 retrofits de um país com 11,4 milhões de imóveis vagos",
-      "link": "https://exame.com/mercado-imobiliario/predio-da-telesp-e-um-dos-69-retrofits-de-um-pais-com-114-milhoes-de-imoveis-vagos/",
-      "summary": "Estudo da Brain com o Santander aponta passivos da obra e burocracia como entraves; no Centro de SP, a Metaforma financiou o Basílio 177 com FII e CRI",
-      "date": "2026-11-29T13:00:21+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/11/basilio177_antes_depois.jpg"
-    },
-    {
-      "id": "076593c693c9",
-      "title": "Aposentadoria do INSS: veja o que muda nas regras a partir de 2027",
-      "link": "https://exame.com/brasil/aposentadoria-do-inss-veja-o-que-muda-nas-regras-a-partir-de-2027/",
-      "summary": "Exigências de idade mínima e pontuação aumentam para quem já contribuía antes da Reforma da Previdência; mudanças entram em vigor em 1º de janeiro e afetam duas regras de transição",
-      "date": "2026-11-29T12:40:54+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "2c1aa7f233a1",
-      "title": "A.I. Is His Wingman",
-      "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
-      "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
-      "date": "2026-11-29T12:16:33+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "532bd8d2ea3f",
-      "title": "Enade 2026: tudo o que você precisa saber sobre a prova de avaliação do ensino superior",
-      "link": "https://exame.com/brasil/enade-2026-tudo-o-que-voce-precisa-saber-sobre-a-prova-de-avaliacao-do-ensino-superior/",
-      "summary": "Exame é obrigatório para estudantes concluintes de cursos de bacharelado e tecnologia; na UEM, 499 alunos de 16 graduações participam da avaliação",
-      "date": "2026-11-29T12:12:12+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "50ccf75b28d9",
-      "title": "Mercedes reage a bombardeio chinês com cinco lançamentos",
-      "link": "https://exame.com/casual/mercedes-reage-a-bombardeio-chines-com-cinco-lancamentos/",
-      "summary": "Nova oferta vai de sedãs compactos e presidenciais a SUVs, passando por elétricos e esportivos",
-      "date": "2026-11-29T12:02:28+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
     },
     {
       "id": "44e418811cb2",
@@ -761,61 +926,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=235;0;235;0/https://storage.morningbrew.com/image/2026-11-24/image-601d13df761a83d15645d36d9c8dce65ac62e35f-4498x3000-jpg/MBD-SundaySpecial-CookingBrew-Menu2027-1126.jpg"
-    },
-    {
-      "id": "fea3fd919fcc",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "date": "2026-11-28T22:28:01+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "c495ccc444e7",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "date": "2026-11-28T20:45:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
-    },
-    {
-      "id": "a9984acf87fa",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "date": "2026-11-28T17:46:47+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "cb0900b7f8db",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "date": "2026-11-28T16:43:39+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "f4cc48adf737",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "date": "2026-11-28T14:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
     },
     {
       "id": "3e64c108520b",
@@ -851,15 +961,15 @@
       "image": "https://static01.nyt.com/images/2026/11/27/podcasts/27hardfork-terence-tao/27hardfork-terence-tao-mediumSquareAt3X.jpg"
     },
     {
-      "id": "04e7f74c15bf",
-      "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-      "link": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
-      "summary": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., where he is said to have developed the idea for Nvidia.",
-      "date": "2026-11-27T10:17:23+00:00",
-      "source": "NYT Artificial Intelligence",
+      "id": "65c893f4d5cd",
+      "title": "AI takes a swing at physics' biggest puzzle",
+      "link": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle",
+      "summary": "PLUS: Give jobs to Nod, the personal agent from n8n",
+      "date": "2026-11-27T11:00:00+00:00",
+      "source": "The Rundown AI",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26xp-dennys-lmgz/26xp-dennys-lmgz-mediumSquareAt3X.jpg"
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/03344d0a-5818-4c62-8a9d-3c7654ec3c21/Quantum_Gravity__Portrait__Paper_and_Cosmic_Geometry.png"
     },
     {
       "id": "781b8c6306a0",
@@ -906,37 +1016,15 @@
       "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=209;0;208;0/https://storage.morningbrew.com/image/2026-11-21/image-a47607081cbb64c8e325aca22db7f359b6bd14c4-4000x2667-jpg/GoodsTradeImportsAndExportGrowth"
     },
     {
-      "id": "3fc622d2b4ef",
-      "title": "Keep on truckin’? In this economy?",
-      "link": "https://www.morningbrew.com/stories/keep-on-truckin-in-this-economy?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "Like a struggling stand-up comedian, the US economy is working through some delivery problems.",
-      "date": "2026-11-27T05:23:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=386;0;385;0/https://storage.morningbrew.com/image/2026-11-21/image-e6194172e4b215927cd61ad3c0f1abc7fbb6b58d-7378x4921-jpg/18wheelersemi-truckonthehighwayatnight"
-    },
-    {
-      "id": "89805df0746b",
-      "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-      "link": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
-      "summary": "The shipping halt, which hit four countries, follows a new U.S. rule that would require licenses for companies in the countries to buy advanced A.I. chips.",
-      "date": "2026-11-27T02:45:41+00:00",
-      "source": "NYT Artificial Intelligence",
+      "id": "b92e92d9027e",
+      "title": "Your AI cheat sheet for Thanksgiving dinner",
+      "link": "https://therundownai.beehiiv.com/p/your-ai-cheat-sheet-for-thanksgiving-dinner",
+      "summary": "PLUS: Use Gemini Tasks to hunt for Black Friday prices",
+      "date": "2026-11-26T11:00:00+00:00",
+      "source": "The Rundown AI",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26nvidia-SEAsia-wvmq/26nvidia-SEAsia-wvmq-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "2728230c7dd8",
-      "title": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
-      "link": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-      "summary": "The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.",
-      "date": "2026-11-25T21:36:35+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25xp-waymos-pqcw/25xp-waymos-pqcw-mediumSquareAt3X.jpg"
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/592e973e-692b-41cb-a463-3ea37b86b4df/AI_Thanksgiving_Feast_in_Autumn_Glow.png"
     },
     {
       "id": "8841cc8ebc2d",
@@ -961,15 +1049,26 @@
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/12730a20-c417-4f95-b71c-7e80bbeed34e_2912x1632.png"
     },
     {
-      "id": "2d79eb9f1da9",
-      "title": "Macy’s T-Day Parade might be without balloons",
-      "link": "https://www.morningbrew.com/stories/macys-t-day-parade-might-be-without-balloons?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "Tropical storm-level winds could derail the aerial displays at the iconic event.",
-      "date": "2026-11-25T06:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-11-24/image-06d64224db485c83a01195f00f3e68817d03121e-3000x2000-jpg/GettyImages-2248787135.jpg"
+      "id": "f7636937d639",
+      "title": "Taylor Capuano and Casey Sarai: Inside Cakes Body’s $100M Empire",
+      "link": "https://hotsmartrich.com/p/taylor-capuano-and-casey-sarai-inside-cakes-body-s-100m-empire",
+      "summary": "What Everyone Gets Wrong About Building a Viral Brand",
+      "date": "2026-11-25T16:11:58+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f9a97041-4b8d-449e-bcb4-25ce9f99eac3/7X4A2384_Large.jpeg"
+    },
+    {
+      "id": "763f9fb3a58e",
+      "title": "Three xAI founders want AI to predict the future",
+      "link": "https://therundownai.beehiiv.com/p/three-xai-founders-want-ai-to-predict-the-future",
+      "summary": "PLUS: How to put Microsoft Copilot to work",
+      "date": "2026-11-25T11:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/802ee9e2-1a13-4b41-93bc-50377d18a80f/epochal.png"
     },
     {
       "id": "97b2c71541b4",
@@ -1038,6 +1137,17 @@
       "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/11/individual-exception-3-1.png?resize=1280%2C446&#038;ssl=1"
     },
     {
+      "id": "c2b98b5a53a3",
+      "title": "Jensen Huang returns to Nvidia",
+      "link": "https://therundownai.beehiiv.com/p/jensen-huang-returns-to-nvidia",
+      "summary": "PLUS: Go beyond the browser with the Claude desktop app",
+      "date": "2026-11-24T11:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/678674d7-cdc1-47a9-9040-d147167118bd/nvidiareturn.png"
+    },
+    {
       "id": "a2a7d67d81a8",
       "title": "Amazon Earnings, The Chip Question, About Agents",
       "link": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
@@ -1047,6 +1157,39 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
+    },
+    {
+      "id": "98f67412f9ae",
+      "title": "Claude helps solve math's biggest open problem",
+      "link": "https://therundownai.beehiiv.com/p/claude-helps-solve-math-s-biggest-open-problem",
+      "summary": "PLUS: Test Gemini 4 Neon on finding billing errors",
+      "date": "2026-11-23T11:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7150271e-1edf-4946-8238-e03fc1dae993/riemann-header-1920x1080.png"
+    },
+    {
+      "id": "88a26b6b5c17",
+      "title": "The Internet Has Missed The Point",
+      "link": "https://hotsmartrich.com/p/the-internet-has-missed-the-point",
+      "summary": "As They Lose Their Minds Over Another Female Founder",
+      "date": "2026-11-23T02:23:23+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b9e230e7-b1a2-4bbd-80c5-011cf8b5f15b/image.png"
+    },
+    {
+      "id": "6dacfb689d26",
+      "title": "$1M of deals",
+      "link": "https://hotsmartrich.com/p/1m-of-deals",
+      "summary": "& le HSR holiday gift list",
+      "date": "2026-11-23T02:01:38+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7e5a98e6-58cc-4873-9df0-f11deb548672/Consumer_News_-_Hot_Smart_Rich_-_Maggie_Sellers_Reum_-_November_22_20261123_040515_0000.jpg"
     },
     {
       "id": "b421c78010f9",
@@ -1082,6 +1225,17 @@
       "image": null
     },
     {
+      "id": "0fdb3a825dbe",
+      "title": "Anthropic pulls off the biggest IPO ever",
+      "link": "https://therundownai.beehiiv.com/p/anthropic-pulls-off-the-biggest-ipo-ever",
+      "summary": "PLUS: Use AI to find a job and prepare to get hired",
+      "date": "2026-11-20T10:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a2bb93b8-0709-4860-894e-87f1516dbbd4/c956b912-2ecb-4b3d-bb0b-5af81f610e0f.png"
+    },
+    {
       "id": "dbde8c391f41",
       "title": "Staying on target in a world of noise, marketing campaigns at various budget levels, and BFCM final call",
       "link": "https://www.hyperstudios.us/p/staying-on-target-in-a-world-of-noise",
@@ -1091,6 +1245,17 @@
       "category_id": "marketing",
       "category_name": "Marketing",
       "image": "https://substackcdn.com/image/fetch/$s_!2eG1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cf72339-cba1-4c42-9afe-147b8d598b3a_900x600.jpeg"
+    },
+    {
+      "id": "93b13379f424",
+      "title": "Margarita Nazarenko: Why Wealthy Women Never Chase Men",
+      "link": "https://hotsmartrich.com/p/margarita-nazarenko-why-wealthy-women-never-chase-men",
+      "summary": "& How It Got Me 1M Followers",
+      "date": "2026-11-19T16:00:00+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a8abebab-c081-4c39-a5a8-3755fe520e3e/HSR_MargaritaNazarenko.png"
     },
     {
       "id": "f0a0c8750d99",
@@ -1115,6 +1280,17 @@
       "image": null
     },
     {
+      "id": "206d5c595628",
+      "title": "Google’s shipping spree continues with Neon",
+      "link": "https://therundownai.beehiiv.com/p/google-shipping-spree-continues-with-neon",
+      "summary": "PLUS: Use AI to rework your LinkedIn profile",
+      "date": "2026-11-19T10:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/15033208-8b11-4382-8caf-cd5914c4a7c7/gemini4neon.png"
+    },
+    {
       "id": "1cb403bf3c36",
       "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition",
       "link": "https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/",
@@ -1124,6 +1300,17 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
+    },
+    {
+      "id": "c7c673163476",
+      "title": "OpenAI’s newest release lands to rough reviews",
+      "link": "https://therundownai.beehiiv.com/p/openai-newest-release-lands-to-rough-reviews",
+      "summary": "PLUS: Turn a spreadsheet into a data story with AI",
+      "date": "2026-11-18T11:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b67d3e59-a77e-433c-84e0-aced1aff9608/62astra.png"
     },
     {
       "id": "ed78873e06ee",
@@ -1148,6 +1335,17 @@
       "image": null
     },
     {
+      "id": "e604d36fea41",
+      "title": "California takes OpenAI to court",
+      "link": "https://therundownai.beehiiv.com/p/california-takes-openai-to-court",
+      "summary": "PLUS: Make your AI usage go further with these tips",
+      "date": "2026-11-17T11:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e2ba6df6-1028-4742-932c-1f69c14e914f/callawsuit.png"
+    },
+    {
       "id": "b1b409897d96",
       "title": "Claude AI for marketing: How teams use it with HubSpot",
       "link": "https://blog.hubspot.com/marketing/claude-for-marketing",
@@ -1168,6 +1366,28 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/Stripe-wordmark-Blurple-Small.png?resize=330%2C138&#038;ssl=1"
+    },
+    {
+      "id": "052cfd484bc1",
+      "title": "get out of your house",
+      "link": "https://hotsmartrich.com/p/get-out-of-your-house",
+      "summary": "how to build great things",
+      "date": "2026-11-16T01:22:47+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/24953a6a-beb6-4c3c-b3e8-a3ad53dd5a3b/Consumer_News_-_Hot_Smart_Rich_-_November_15_-_Image_template.png"
+    },
+    {
+      "id": "2041e2063e9e",
+      "title": "There Was $18 Billion in the Room",
+      "link": "https://hotsmartrich.com/p/there-was-18-billion-in-the-room",
+      "summary": "Here's What We Told Them About Money, Marriage, and Investing",
+      "date": "2026-11-14T00:26:30+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e56952f1-f4e0-428e-912a-7a4a0c1931ad/2-thumb_1.png"
     },
     {
       "id": "04e68da5c7be",
@@ -1192,15 +1412,15 @@
       "image": "https://no-cache.hubspot.com/cta/default/53/b0f73a5e-16e4-41fd-9511-8564efc560a7.png"
     },
     {
-      "id": "cecd8b632885",
-      "title": "Sharp Tech on Video: Nvidia After Jensen Huang, Ominous News for American AI, D.C. Gets Its Revenge",
-      "link": "https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge/",
-      "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-      "date": "2026-11-13T03:47:52+00:00",
-      "source": "Stratechery",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
+      "id": "a2aa8ddce83c",
+      "title": "Allison Ellsworth: $2B Poppi Exit, Her AI Framework for Startups",
+      "link": "https://hotsmartrich.com/p/allison-ellsworth-2b-poppi-exit-her-ai-framework-for-startups",
+      "summary": "and Making 44 People Rich",
+      "date": "2026-11-11T19:28:15+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5111ba3f-df59-4ac3-b065-60bcf9be3ca3/image.png"
     },
     {
       "id": "75f25595212e",
@@ -1236,15 +1456,26 @@
       "image": "https://no-cache.hubspot.com/cta/default/53/9dd5e54b-fbef-4dd0-bc44-1689feb1ea18.png"
     },
     {
-      "id": "7ab262bb57ef",
-      "title": "Obstacles in marketing automation and how to fix them [2026]",
-      "link": "https://blog.hubspot.com/marketing/marketing-automation-challenges",
-      "summary": "Most obstacles in marketing automation aren’t actually automation problems. 86.4% of marketing teams now use AI somewhere in their workflows. Yet, measuring ROI still tops the challenge list at 33%, according to HubSpot’s 2026 State of Marketing Report.",
-      "date": "2026-11-06T15:45:05+00:00",
-      "source": "HubSpot Blog",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://no-cache.hubspot.com/cta/default/53/475547db-03b5-4722-b941-be5dca650abf.png"
+      "id": "a82eda865c65",
+      "title": "introducing the worlds worst influencer",
+      "link": "https://hotsmartrich.com/p/introducing-the-worlds-worst-influencer",
+      "summary": "the internet is obsessed with daddy issues",
+      "date": "2026-11-09T01:59:51+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/44fe6f06-791e-49aa-bfac-a29647aadc7f/Consumer_News_-_Hot_Smart_Rich_-_Krissy_Cela__Karlie_Kloss__Whitney_Leavitt_-_November_8.png"
+    },
+    {
+      "id": "26f6260968fc",
+      "title": "The Internet's Weirdest Obsessions Are Becoming Big Business",
+      "link": "https://hotsmartrich.com/p/the-internet-s-weirdest-obsessions-are-becoming-big-business",
+      "summary": "What tradwives, Rolex collectors and romantasy fans reveal about the commercial power of belonging, and why I'm applying the same thinking to HSR.",
+      "date": "2026-11-06T05:00:00+00:00",
+      "source": "Hot Smart Rich",
+      "category_id": "lifestyle",
+      "category_name": "Lifestyle & Comportamento",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/96ec763b-dce1-4477-b007-277821153afd/2-case-study-watch-1200x630.png"
     },
     {
       "id": "2591c18c8a01",
@@ -1410,17 +1641,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/8c000451-2632-4c4c-a1bb-32d598802615_2912x1632.png"
-    },
-    {
-      "id": "257a13498448",
-      "title": "Why everything is losing its luster (and a reminder to fight back)",
-      "link": "https://www.hyperstudios.us/p/why-everything-is-losing-its-luster",
-      "summary": "its kinda chic to recommend 10/10 niche habits that are also five things I cant live without",
-      "date": "2026-08-18T18:42:55+00:00",
-      "source": "Hyper Studios",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/2WvF1EsGu_k"
     }
   ]
 }
