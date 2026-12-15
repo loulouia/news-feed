@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T01:30:47.077689+00:00",
-  "total_articles": 150,
+  "generated_at": "2026-12-15T07:15:36.994679+00:00",
+  "total_articles": 110,
   "categories": [
     {
       "id": "tech-ia",
       "name": "Tech & IA",
       "icon": "⚡",
       "color": "accent",
-      "count": 60
+      "count": 50
     },
     {
       "id": "marketing",
       "name": "Marketing",
       "icon": "📣",
       "color": "blue",
-      "count": 50
+      "count": 20
     },
     {
       "id": "negocios",
@@ -33,405 +33,911 @@
   ],
   "featured": [
     {
-      "id": "374133115d5c",
-      "title": "becoming the woman you were always meant to be",
-      "link": "https://hotsmartrich.com/p/becoming-the-woman-you-were-always-meant-to-be",
-      "summary": "a true cheat code",
-      "date": "2026-12-14T01:00:00+00:00",
-      "source": "Hot Smart Rich",
-      "category_id": "lifestyle",
-      "category_name": "Lifestyle & Comportamento",
-      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f08a1669-1141-4694-bb5d-56205aac5b4f/Copy_of_Copy_of_Copy_of_Consumer_News_-_Hot_Smart_Rich_-_Maggie_Sellers_Reum_-_November_22.jpeg"
+      "id": "4cc88399307a",
+      "title": "The low and slow firing of Lisa Cook took a turn",
+      "link": "https://www.morningbrew.com/stories/the-low-and-slow-firing-of-lisa-cook-took-a-turn?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "The Trump administration says there’s no active criminal investigation into Cook's activity.",
+      "date": "2026-12-15T05:01:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=178;0;177;0/https://storage.morningbrew.com/image/2026-12-14/image-74e0cccbbe3eac33ccb6b9e7434d7562f6269c0a-3408x2272-jpg/GettyImages-2308610601.jpg"
     },
     {
-      "id": "81dc5fc1ffb4",
-      "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-      "link": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-      "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
-      "date": "2026-12-14T00:00:05+00:00",
+      "id": "d3e6ea3b393d",
+      "title": "Car washes have become a tax write-off",
+      "link": "https://www.morningbrew.com/stories/car-washes-have-become-a-tax-write-off?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "An incentive in Trump's tax bill passed last year has made the businesses more attractive for investors",
+      "date": "2026-12-15T05:01:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-14/image-44835f705b25fd50571c0f0dcc1612a8996c6db0-1500x1000-jpg/MBD_12142026_CarWash_01.jpg"
+    },
+    {
+      "id": "a0e294c7a218",
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "date": "2026-12-15T02:29:27+00:00",
       "source": "NYT Artificial Intelligence",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-AI-UN-qzhp/13biz-AI-UN-qzhp-mediumSquareAt3X.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X.jpg"
     },
     {
-      "id": "e5181558c6e1",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "date": "2026-12-13T21:51:05+00:00",
+      "id": "3c2a58d62bcd",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "date": "2026-12-15T01:06:42+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
     },
     {
-      "id": "c6e7c77e9e8a",
-      "title": "Ataque com drones mata seis militares na Colômbia",
-      "link": "https://exame.com/mundo/ataque-com-drones-mata-seis-militares-na-colombia/",
-      "summary": "Exército atribui ataque à guerrilha do Exército de Libertação Nacional (ELN); governo colombiano anunciou investimentos em sistemas de defesa contra drones",
-      "date": "2026-12-13T21:04:24+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "a2fbd98fe852",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-0a5",
-      "summary": "Reformation says goodbye to 2026 with Ciara Miller, Expedia takes Emily in Paris beyond the screen, and Hinge reframes early dating overthinking as an invitation to get curious.",
-      "date": "2026-12-13T20:34:22+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!bKuo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8ebb11c-5255-4236-a9a2-ac74ce903bb1_1557x921.jpeg"
-    },
-    {
-      "id": "946579c34c19",
-      "title": "The best apps to make new friends right now",
-      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "date": "2026-12-13T20:00:00+00:00",
+      "id": "c5602f4c1183",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "date": "2026-12-15T00:46:47+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": null
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
+    },
+    {
+      "id": "7e978bb9aeb8",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others ...",
+      "date": "2026-12-14T23:29:12+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     }
   ],
   "articles": [
     {
-      "id": "1090cedbd3ac",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk...",
-      "date": "2026-12-13T19:43:13+00:00",
+      "id": "c56a3d5556cb",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "date": "2026-12-14T23:13:28+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "0b4ef97bc5c5",
+      "title": "US–Dutch rift over chipmaking tech comes out at G20",
+      "link": "https://www.morningbrew.com/stories/us-dutch-rift-over-chipmaking-tech-comes-out-at-g20?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "The US Congress is aiming to pass export controls that would impact Dutch chipmaking machine maker ASML.",
+      "date": "2026-12-14T22:08:01+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=308;0;306;0/https://storage.morningbrew.com/image/2026-12-14/image-8f4fa913ed4826ceaa32dcec14127995f8d37068-5900x3933-jpg/GettyImages-2309862740.jpg"
+    },
+    {
+      "id": "d1a8a490e3d9",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles a...",
+      "date": "2026-12-14T22:00:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "8f6de7f7bfe5",
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "date": "2026-12-13T19:33:17+00:00",
+      "id": "b059bf9ccb99",
+      "title": "Fernanda Torres negocia atuação em filme de Todd Haynes com Cate Blanchett e Penélope Cruz, diz site",
+      "link": "https://exame.com/pop/fernanda-torres-negocia-atuacao-em-filme-de-todd-haynes-com-cate-blanchett-e-penelope-cruz-diz-site/",
+      "summary": "Segundo a Variety, a previsão é que a pré-produção e as filmagens sejam realizadas entre março e julho de 2027",
+      "date": "2026-12-14T21:40:43+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "77d65441faa4",
+      "title": "'Harry Potter': J.K. Rowling explica por que não vai à estreia da nova série da HBO",
+      "link": "https://exame.com/pop/harry-potter-j-k-rowling-explica-por-que-nao-vai-a-estreia-da-nova-serie-da-hbo/",
+      "summary": "Ausência foi comunicada pela própria autora em uma publicação no X",
+      "date": "2026-12-14T21:30:52+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2020/05/J.K.-Rowling.jpg"
+    },
+    {
+      "id": "d0c6166bb5bc",
+      "title": "Leonardo DiCaprio lamenta morte de cacique Raoni: 'Um dos mais corajosos defensores da vida'",
+      "link": "https://exame.com/pop/leonardo-dicaprio-lamenta-morte-de-cacique-raoni-um-dos-mais-corajosos-defensores-da-vida/",
+      "summary": "Astro de Hollywood destacou a trajetória do indígena na defesa da Amazônia e dos direitos dos povos originários",
+      "date": "2026-12-14T20:55:45+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/r.jpg"
+    },
+    {
+      "id": "7d6d84c72948",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden ...",
+      "date": "2026-12-14T20:48:44+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "a377a7a2ca73",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "date": "2026-12-14T20:41:52+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+      "image": null
     },
     {
-      "id": "97df790046c3",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "date": "2026-12-13T18:46:34+00:00",
+      "id": "e65db3c130c0",
+      "title": "'O Último Voo da Nave': Xuxa anuncia show em Brasília e nova data em São Paulo; veja preços",
+      "link": "https://exame.com/pop/o-ultimo-voo-da-nave-xuxa-anuncia-show-em-brasilia-e-nova-data-em-sao-paulo-veja-precos/",
+      "summary": "Turnê revisita sucessos que marcaram a carreira da apresentadora",
+      "date": "2026-12-14T20:04:40+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "d03265f67216",
+      "title": "One label is about to change how you shop online",
+      "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you se...",
+      "date": "2026-12-14T19:41:50+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "7dd0fa00f935",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "date": "2026-12-14T19:38:11+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
     },
     {
-      "id": "59deccf0113f",
-      "title": "Inmet alerta para tempestades em cinco estados e prevê risco máximo no RS",
-      "link": "https://exame.com/brasil/inmet-alerta-para-tempestades-em-cinco-estados-e-preve-risco-maximo-no-rs/",
-      "summary": "Instituto publicou três avisos meteorológicos que abrangem os estados da região Sul e áreas de São Paulo e Mato Grosso do Sul",
-      "date": "2026-12-13T18:44:09+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "8353ca31e24b",
-      "title": "Dino vota para início da escala 5x2 a partir de quarta-feira, 16",
-      "link": "https://exame.com/brasil/dino-vota-para-inicio-da-escala-5x2-a-partir-de-16-de-dezembro/",
-      "summary": "Relator propõe jornada diária de 8 horas e 24 minutos na ausência de acordo coletivo, sem pagamento de horas extras; julgamento no STF começa nesta segunda-feira, 14",
-      "date": "2026-12-13T17:51:51+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "b6072be44854",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "date": "2026-12-13T17:05:00+00:00",
+      "id": "17f788555433",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "date": "2026-12-14T19:32:28+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
     },
     {
-      "id": "19ac82740fd7",
-      "title": "Novo chanceler de Israel chama situação em Gaza de tragédia",
-      "link": "https://exame.com/mundo/novo-chanceler-de-israel-chama-situacao-em-gaza-de-tragedia/",
-      "summary": "Yair Lapid critica a gestão diplomática de Benjamin Netanyahu, anuncia reaproximação com países europeus e descarta a criação de um Estado palestino nos próximos anos",
-      "date": "2026-12-13T17:04:56+00:00",
+      "id": "948fb608e522",
+      "title": "Creatina pode aumentar massa magra mesmo sem exercícios, aponta estudo",
+      "link": "https://exame.com/ciencia/creatina-pode-aumentar-massa-magra-mesmo-sem-exercicios-aponta-estudo/",
+      "summary": "Pesquisa acompanhou adultos de 45 a 65 anos durante três meses e identificou ganhos de força e massa magra associados ao consumo do suplemento",
+      "date": "2026-12-14T19:28:31+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "198d6b741f8e",
-      "title": "Como mostrar extensões de arquivo no Windows 11",
-      "link": "https://exame.com/tecnologia/examelab/como-mostrar-extensoes-de-arquivo-no-windows-11/",
-      "summary": "Exibir .pdf, .jpg e .txt no Explorador de Arquivos ajuda a reconhecer o formato real de cada documento e mostra por que renomear não converte nada",
-      "date": "2026-12-13T17:01:31+00:00",
+      "id": "c426edba8244",
+      "title": "Zuckerberg perde R$ 55 bilhões em um dia com 'apagão' no WhatsApp, Facebook e Instagram",
+      "link": "https://exame.com/tecnologia/zuckerberg-perde-r-55-bilhoes-queda-meta/",
+      "summary": "A fortuna estimada de Mark Zuckerberg caiu para US$ 226,3 bilhões em um pregão marcado por um corte no preço-alvo da Meta e pela falha em seus aplicativos",
+      "date": "2026-12-14T19:21:53+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "7aea7ba46d42",
-      "title": "Lula embarca para o G20 e busca diálogo com Trump, Xi Jinping e Putin",
-      "link": "https://exame.com/brasil/lula-embarca-para-o-g20-e-busca-dialogo-com-trump-xi-jinping-e-putin/",
-      "summary": "Presidente terá reunião bilateral com Xi Jinping, encontro trilateral com Sheinbaum e Carney e conversa com sindicalistas americanos; divergências com Trump ameaçam declaração conjunta do G20",
-      "date": "2026-12-13T16:50:25+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "f29561dd20b3",
-      "title": "PF passa a exigir conta individual no gov.br para emissão de passaporte",
-      "link": "https://exame.com/brasil/pf-passa-a-exigir-conta-individual-no-gov-br-para-emissao-de-passaporte/",
-      "summary": "Nova regra entra em vigor em 14 de dezembro e também vale para crianças e adolescentes; integração à plataforma permitirá o preenchimento automático de parte dos dados dos solicitantes",
-      "date": "2026-12-13T16:48:51+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "51d0f54d2cdf",
-      "title": "I’m 30. If you feel lost in your 20s, read this.",
-      "link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
-      "summary": "The secure future you’re looking for doesn’t exist anymore",
-      "date": "2026-12-13T16:34:54+00:00",
-      "source": "Dan Koe",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/70e1b28c-3d9b-4fab-a273-83787664ab7e_1920x1080.jpeg"
-    },
-    {
-      "id": "ec90e74ef9ae",
-      "title": "'Feito Pipa' conquista cinco prêmios no Festival de Havana",
-      "link": "https://exame.com/casual/feito-pipa-conquista-cinco-premios-no-festival-de-havana/",
-      "summary": "Produção já ultrapassou 200 mil espectadores nos cinemas nacionais e segue acumulando reconhecimento internacional",
-      "date": "2026-12-13T16:32:01+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "6d38866386c6",
-      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-      "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-      "summary": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-      "date": "2026-12-13T16:23:20+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "8e4be4b5d228",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "date": "2026-12-13T16:00:00+00:00",
+      "id": "1f5c6d5d927d",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "date": "2026-12-14T19:20:57+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
+      "image": null
     },
     {
-      "id": "eb298acfbba5",
-      "title": "Trump recebe G20 em Miami com Putin por vídeo e jantar com Xi",
-      "link": "https://exame.com/mundo/trump-recebe-g20-em-miami-com-putin-por-video-e-jantar-com-xi/",
-      "summary": "Líderes mundiais chegam à Flórida para a cúpula no clube de golfe de Doral, com as guerras na Ucrânia e no Oriente Médio na agenda",
-      "date": "2026-12-13T15:50:11+00:00",
+      "id": "afd302f3c050",
+      "title": "Eleição no Rio: Toffoli acompanha Zanin, e STF tem placar de 3 a 1 contra segundo turno",
+      "link": "https://exame.com/brasil/segundo-turno-no-rio-toffoli-acompanha-zanin-e-stf-tem-placar-de-3-a-1-contra-acao-do-psd/",
+      "summary": "Voto de Toffoli segue entendimento do relator; Gilmar Mendes divergiu, e outros seis ministros ainda precisam votar no plenário virtual",
+      "date": "2026-12-14T19:17:29+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "67021308bfe9",
-      "title": "Everything You’ve Missed In Marketing This Week",
-      "link": "https://becauseofmarketing.substack.com/p/everything-youve-missed-in-marketing",
-      "summary": "Barbour brings its signature tartan to the family dog, Blank Street & UGG collaborate with a bespoke cup sleeve and Pantene taps sister Alix and Ashtin Earle",
-      "date": "2026-12-13T15:39:01+00:00",
-      "source": "Because of Marketing",
+      "id": "5867a9be49d1",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "date": "2026-12-14T19:13:47+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "4086e78831de",
+      "title": "Oracle supera previsões com nuvem de IA, mas queima US$ 24 bilhões em um trimestre",
+      "link": "https://exame.com/invest/mercados/oracle-supera-previsoes-com-nuvem-de-ia-mas-queima-us-24-bilhoes-em-um-trimestre/",
+      "summary": "Receita sobe 38% com data centers de IA, mas gasto antecipado pesa no caixa",
+      "date": "2026-12-14T19:06:34+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "c9c6dc70c453",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to cli...",
+      "date": "2026-12-14T19:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "a15a14e1bc38",
+      "title": "Gol contra e polêmica nos pênaltis: entenda por que Vozinha foi o vilão em vice do Colo-Colo",
+      "link": "https://exame.com/esporte/gol-contra-e-polemica-nos-penaltis-entenda-por-que-vozinha-foi-o-vilao-em-vice-do-colo-colo/",
+      "summary": "Goleiro é criticado após atuação no tempo normal e nas penalidades na decisão da Copa do Chile",
+      "date": "2026-12-14T18:49:47+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "a9c6cf59893d",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg report...",
+      "date": "2026-12-14T18:32:19+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "b4459d526827",
+      "title": "Lula se reúne com Xi Jinping, Sheinbaum e Carney nesta terça-feira",
+      "link": "https://exame.com/mundo/lula-se-reune-com-xi-jinping-sheinbaum-e-carney-nesta-terca-feira/",
+      "summary": "Bilaterais em Miami colocam acordos de livre comércio com Canadá e México na pauta, em resposta às negociações isoladas de Argentina e Uruguai fora do Mercosul",
+      "date": "2026-12-14T18:21:32+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "d3a07180633c",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better...",
+      "date": "2026-12-14T18:17:55+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "82c4fe296426",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "date": "2026-12-14T18:17:53+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "72e55f32bf70",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and t...",
+      "date": "2026-12-14T18:16:12+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "69162855cf8e",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "date": "2026-12-14T17:49:03+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/ms-outage-hero-2304360163.jpg?resize=1200,894"
+    },
+    {
+      "id": "07add53d91c1",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to ...",
+      "date": "2026-12-14T17:37:01+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "62f4013d6cd9",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's ...",
+      "date": "2026-12-14T17:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "84bde0342f67",
+      "title": "K Shaped Marketing Economy, Graphic Design Shift & Trad Marketing Cop",
+      "link": "https://www.hyperstudios.us/p/k-shaped-marketing-economy-graphic",
+      "summary": "Get in, we’re humanwashing the minimic epidemic amongst the doomspenders",
+      "date": "2026-12-14T16:06:44+00:00",
+      "source": "Hyper Studios",
       "category_id": "marketing",
       "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!OORh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F670e84cd-40a3-44a0-b38f-854eee1306bc_1280x720.png"
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/-GpknKSnhoY"
     },
     {
-      "id": "0e503beca3d7",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Swit...",
-      "date": "2026-12-13T15:34:23+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "cef1b3bc6fb7",
-      "title": "My favorite albums of 2026",
-      "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definite...",
-      "date": "2026-12-13T15:30:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "3ff25bd01484",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SE...",
-      "date": "2026-12-13T15:28:44+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "dd1b281b56f6",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "date": "2026-12-13T15:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "d6e152d4d015",
-      "title": "Boox’s Picco takes the tiny e-reader crown",
-      "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on...",
-      "date": "2026-12-13T15:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "536c455f3289",
-      "title": "Por que os EUA fecharam uma passagem na fronteira com o Canadá até 2028",
-      "link": "https://exame.com/mundo/por-que-os-eua-fecharam-uma-passagem-na-fronteira-com-o-canada-ate-2028/",
-      "summary": "Inaugurado em 1937, o complexo histórico de Alburg Springs, em Vermont, passará por obras de modernização. Durante o período, motoristas deverão utilizar três passagens alternativas na região",
-      "date": "2026-12-13T14:31:59+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "8e33a6aebbe1",
-      "title": "Why I’m returning the hottest cameras of the year",
-      "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-      "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo ...",
-      "date": "2026-12-13T14:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "0e4184ef33c8",
-      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-      "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Ba...",
-      "date": "2026-12-13T13:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "23f2042ed161",
-      "title": "The best gift is a reason to step out of the house",
-      "link": "https://www.morningbrew.com/stories/the-best-gift-is-experience?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "Gifting an experience is a good experience.",
-      "date": "2026-12-13T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-11/image-bca032078a13d55352e3d977acde449d8d265b54-1500x1000-jpg/MBD_LMGG2026_1_SM_121026.jpg"
-    },
-    {
-      "id": "e3b33f300b8a",
-      "title": "Everyone needs a gift from Kum & Go",
-      "link": "https://www.morningbrew.com/stories/gas-station-gifts?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "How to buy gifts at a gas station or convenience store.",
-      "date": "2026-12-13T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-11/image-c9cbae01e23ac6042a762d15b385a474d0bc3a30-1500x1000-jpg/MBD_LMGG2026_2_SM_121026.jpg"
-    },
-    {
-      "id": "2b07f35c1d2a",
-      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-      "link": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
-      "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
-      "date": "2026-12-12T23:53:22+00:00",
+      "id": "7a9d6f247356",
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "date": "2026-12-14T16:04:10+00:00",
       "source": "NYT Artificial Intelligence",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-jensen-lookalike-05-tkgf/12biz-jensen-lookalike-05-tkgf-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "id": "4ad22edeadde",
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-      "date": "2026-12-12T22:10:44+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2020/09/palantir-glitch1.jpg?resize=1200,674"
-    },
-    {
-      "id": "f53e18f374c7",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "date": "2026-12-12T20:50:56+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "40b11abf0b39",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-      "date": "2026-12-12T20:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg"
     }
   ],
   "all_articles": [
+    {
+      "id": "4cc88399307a",
+      "title": "The low and slow firing of Lisa Cook took a turn",
+      "link": "https://www.morningbrew.com/stories/the-low-and-slow-firing-of-lisa-cook-took-a-turn?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "The Trump administration says there’s no active criminal investigation into Cook's activity.",
+      "date": "2026-12-15T05:01:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=178;0;177;0/https://storage.morningbrew.com/image/2026-12-14/image-74e0cccbbe3eac33ccb6b9e7434d7562f6269c0a-3408x2272-jpg/GettyImages-2308610601.jpg"
+    },
+    {
+      "id": "d3e6ea3b393d",
+      "title": "Car washes have become a tax write-off",
+      "link": "https://www.morningbrew.com/stories/car-washes-have-become-a-tax-write-off?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "An incentive in Trump's tax bill passed last year has made the businesses more attractive for investors",
+      "date": "2026-12-15T05:01:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-14/image-44835f705b25fd50571c0f0dcc1612a8996c6db0-1500x1000-jpg/MBD_12142026_CarWash_01.jpg"
+    },
+    {
+      "id": "a0e294c7a218",
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "date": "2026-12-15T02:29:27+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "3c2a58d62bcd",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "date": "2026-12-15T01:06:42+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "c5602f4c1183",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "date": "2026-12-15T00:46:47+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
+    },
+    {
+      "id": "7e978bb9aeb8",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others ...",
+      "date": "2026-12-14T23:29:12+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "c56a3d5556cb",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "date": "2026-12-14T23:13:28+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "0b4ef97bc5c5",
+      "title": "US–Dutch rift over chipmaking tech comes out at G20",
+      "link": "https://www.morningbrew.com/stories/us-dutch-rift-over-chipmaking-tech-comes-out-at-g20?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "The US Congress is aiming to pass export controls that would impact Dutch chipmaking machine maker ASML.",
+      "date": "2026-12-14T22:08:01+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=308;0;306;0/https://storage.morningbrew.com/image/2026-12-14/image-8f4fa913ed4826ceaa32dcec14127995f8d37068-5900x3933-jpg/GettyImages-2309862740.jpg"
+    },
+    {
+      "id": "d1a8a490e3d9",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles a...",
+      "date": "2026-12-14T22:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "b059bf9ccb99",
+      "title": "Fernanda Torres negocia atuação em filme de Todd Haynes com Cate Blanchett e Penélope Cruz, diz site",
+      "link": "https://exame.com/pop/fernanda-torres-negocia-atuacao-em-filme-de-todd-haynes-com-cate-blanchett-e-penelope-cruz-diz-site/",
+      "summary": "Segundo a Variety, a previsão é que a pré-produção e as filmagens sejam realizadas entre março e julho de 2027",
+      "date": "2026-12-14T21:40:43+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "77d65441faa4",
+      "title": "'Harry Potter': J.K. Rowling explica por que não vai à estreia da nova série da HBO",
+      "link": "https://exame.com/pop/harry-potter-j-k-rowling-explica-por-que-nao-vai-a-estreia-da-nova-serie-da-hbo/",
+      "summary": "Ausência foi comunicada pela própria autora em uma publicação no X",
+      "date": "2026-12-14T21:30:52+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2020/05/J.K.-Rowling.jpg"
+    },
+    {
+      "id": "d0c6166bb5bc",
+      "title": "Leonardo DiCaprio lamenta morte de cacique Raoni: 'Um dos mais corajosos defensores da vida'",
+      "link": "https://exame.com/pop/leonardo-dicaprio-lamenta-morte-de-cacique-raoni-um-dos-mais-corajosos-defensores-da-vida/",
+      "summary": "Astro de Hollywood destacou a trajetória do indígena na defesa da Amazônia e dos direitos dos povos originários",
+      "date": "2026-12-14T20:55:45+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/r.jpg"
+    },
+    {
+      "id": "7d6d84c72948",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden ...",
+      "date": "2026-12-14T20:48:44+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "a377a7a2ca73",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "date": "2026-12-14T20:41:52+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "e65db3c130c0",
+      "title": "'O Último Voo da Nave': Xuxa anuncia show em Brasília e nova data em São Paulo; veja preços",
+      "link": "https://exame.com/pop/o-ultimo-voo-da-nave-xuxa-anuncia-show-em-brasilia-e-nova-data-em-sao-paulo-veja-precos/",
+      "summary": "Turnê revisita sucessos que marcaram a carreira da apresentadora",
+      "date": "2026-12-14T20:04:40+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "d03265f67216",
+      "title": "One label is about to change how you shop online",
+      "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you se...",
+      "date": "2026-12-14T19:41:50+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "7dd0fa00f935",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "date": "2026-12-14T19:38:11+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "17f788555433",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "date": "2026-12-14T19:32:28+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "948fb608e522",
+      "title": "Creatina pode aumentar massa magra mesmo sem exercícios, aponta estudo",
+      "link": "https://exame.com/ciencia/creatina-pode-aumentar-massa-magra-mesmo-sem-exercicios-aponta-estudo/",
+      "summary": "Pesquisa acompanhou adultos de 45 a 65 anos durante três meses e identificou ganhos de força e massa magra associados ao consumo do suplemento",
+      "date": "2026-12-14T19:28:31+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "c426edba8244",
+      "title": "Zuckerberg perde R$ 55 bilhões em um dia com 'apagão' no WhatsApp, Facebook e Instagram",
+      "link": "https://exame.com/tecnologia/zuckerberg-perde-r-55-bilhoes-queda-meta/",
+      "summary": "A fortuna estimada de Mark Zuckerberg caiu para US$ 226,3 bilhões em um pregão marcado por um corte no preço-alvo da Meta e pela falha em seus aplicativos",
+      "date": "2026-12-14T19:21:53+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "1f5c6d5d927d",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "date": "2026-12-14T19:20:57+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "afd302f3c050",
+      "title": "Eleição no Rio: Toffoli acompanha Zanin, e STF tem placar de 3 a 1 contra segundo turno",
+      "link": "https://exame.com/brasil/segundo-turno-no-rio-toffoli-acompanha-zanin-e-stf-tem-placar-de-3-a-1-contra-acao-do-psd/",
+      "summary": "Voto de Toffoli segue entendimento do relator; Gilmar Mendes divergiu, e outros seis ministros ainda precisam votar no plenário virtual",
+      "date": "2026-12-14T19:17:29+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "5867a9be49d1",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "date": "2026-12-14T19:13:47+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "4086e78831de",
+      "title": "Oracle supera previsões com nuvem de IA, mas queima US$ 24 bilhões em um trimestre",
+      "link": "https://exame.com/invest/mercados/oracle-supera-previsoes-com-nuvem-de-ia-mas-queima-us-24-bilhoes-em-um-trimestre/",
+      "summary": "Receita sobe 38% com data centers de IA, mas gasto antecipado pesa no caixa",
+      "date": "2026-12-14T19:06:34+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "c9c6dc70c453",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to cli...",
+      "date": "2026-12-14T19:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "a15a14e1bc38",
+      "title": "Gol contra e polêmica nos pênaltis: entenda por que Vozinha foi o vilão em vice do Colo-Colo",
+      "link": "https://exame.com/esporte/gol-contra-e-polemica-nos-penaltis-entenda-por-que-vozinha-foi-o-vilao-em-vice-do-colo-colo/",
+      "summary": "Goleiro é criticado após atuação no tempo normal e nas penalidades na decisão da Copa do Chile",
+      "date": "2026-12-14T18:49:47+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "a9c6cf59893d",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg report...",
+      "date": "2026-12-14T18:32:19+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "b4459d526827",
+      "title": "Lula se reúne com Xi Jinping, Sheinbaum e Carney nesta terça-feira",
+      "link": "https://exame.com/mundo/lula-se-reune-com-xi-jinping-sheinbaum-e-carney-nesta-terca-feira/",
+      "summary": "Bilaterais em Miami colocam acordos de livre comércio com Canadá e México na pauta, em resposta às negociações isoladas de Argentina e Uruguai fora do Mercosul",
+      "date": "2026-12-14T18:21:32+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "d3a07180633c",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better...",
+      "date": "2026-12-14T18:17:55+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "82c4fe296426",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "date": "2026-12-14T18:17:53+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "72e55f32bf70",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and t...",
+      "date": "2026-12-14T18:16:12+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "69162855cf8e",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "date": "2026-12-14T17:49:03+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/ms-outage-hero-2304360163.jpg?resize=1200,894"
+    },
+    {
+      "id": "07add53d91c1",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to ...",
+      "date": "2026-12-14T17:37:01+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "62f4013d6cd9",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's ...",
+      "date": "2026-12-14T17:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "84bde0342f67",
+      "title": "K Shaped Marketing Economy, Graphic Design Shift & Trad Marketing Cop",
+      "link": "https://www.hyperstudios.us/p/k-shaped-marketing-economy-graphic",
+      "summary": "Get in, we’re humanwashing the minimic epidemic amongst the doomspenders",
+      "date": "2026-12-14T16:06:44+00:00",
+      "source": "Hyper Studios",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/-GpknKSnhoY"
+    },
+    {
+      "id": "7a9d6f247356",
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "date": "2026-12-14T16:04:10+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "ad7dfe3c3bb0",
+      "title": "Grounding AI: What it is and why marketers should care",
+      "link": "https://blog.hubspot.com/marketing/grounding-ai",
+      "summary": "Grounding AI connects a generative AI system to real, external information so that its answers are based on trusted, approved evidence.",
+      "date": "2026-12-14T15:50:02+00:00",
+      "source": "HubSpot Blog",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://no-cache.hubspot.com/cta/default/53/07ca2318-c9e0-4b5d-bcba-95cec5cb4958.png"
+    },
+    {
+      "id": "426c2f451976",
+      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+      "link": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+      "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
+      "date": "2026-12-14T15:49:50+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/14biz-ev-battery-01-czvw/14biz-ev-battery-01-czvw-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "9b9211f00af8",
+      "title": "How to create advanced marketing performance reports in HubSpot",
+      "link": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
+      "summary": "Leaders want to know what marketing contributes to pipeline and revenue, but much marketing reporting stops at clicks and opens. Marketers need advanced performance reporting to connect their work to deals, defend their budgets, and decide where to invest next.",
+      "date": "2026-12-14T15:35:01+00:00",
+      "source": "HubSpot Blog",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://no-cache.hubspot.com/cta/default/53/b9960dd8-68b8-4caa-8a08-d3f7b7c3406e.png"
+    },
+    {
+      "id": "5f7d8d5e2dc7",
+      "title": "How to measure ChatGPT ads before you scale budget",
+      "link": "https://blog.hubspot.com/marketing/chatgpt-ads-measurement",
+      "summary": "ChatGPT ads measurement connects impressions, clicks, conversions, and business outcomes to help marketers determine whether campaigns justify additional spending. A reliable strategy combines OpenAI Ads Manager data with website activity and CRM records to evaluate what happens after someone int...",
+      "date": "2026-12-14T15:30:02+00:00",
+      "source": "HubSpot Blog",
+      "category_id": "marketing",
+      "category_name": "Marketing",
+      "image": "https://no-cache.hubspot.com/cta/default/53/b9960dd8-68b8-4caa-8a08-d3f7b7c3406e.png"
+    },
+    {
+      "id": "5d7dc5e80619",
+      "title": "AI Computers",
+      "link": "https://stratechery.com/2026/ai-computers/",
+      "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+      "date": "2026-12-14T11:45:43+00:00",
+      "source": "Stratechery",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-1.png?resize=1700%2C1619&#038;ssl=1"
+    },
+    {
+      "id": "95e75748eb85",
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "date": "2026-12-14T11:40:20+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "1c064d9bf084",
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "date": "2026-12-14T10:01:39+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png"
+    },
+    {
+      "id": "0e375214f59f",
+      "title": "OpenAI wins back the crowd",
+      "link": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
+      "summary": "PLUS: Answer emails with AI that knows your business",
+      "date": "2026-12-14T10:00:00+00:00",
+      "source": "The Rundown AI",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/11ae8070-151b-49e8-9efc-6a0e287e4e84/astra63.png"
+    },
+    {
+      "id": "6876745d1dc7",
+      "title": "Before economic-oriented G20, Vance talked wealth inequality",
+      "link": "https://www.morningbrew.com/stories/before-economic-oriented-g20-vance-talked-wealth-inequality?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "At the first US-based G20 since 2009, the world leaders will discuss AI, deregulation, and energy supply chains.",
+      "date": "2026-12-14T08:01:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=430;0;430;0/https://storage.morningbrew.com/image/2026-12-14/image-134336f25826ca01a117251f466d59c2d6bca313-8256x5504-jpg/US-POLITICS-TRUMP-G20"
+    },
+    {
+      "id": "4a3d88d1fbda",
+      "title": "Colormaxxing, cat amenities to saturate ’27 housing market",
+      "link": "https://www.morningbrew.com/stories/colormaxxing-cat-amenities-to-saturate-27-housing-market?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "Zillow also also found that “elevated” is more popular than “cozy,” and “efficiency” has supplanted “sustainability.”",
+      "date": "2026-12-14T08:01:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=250;0;250;0/https://storage.morningbrew.com/image/2026-12-14/image-073929151ec1fc786f658dfa0f0e2422bcacb23e-4825x3214-jpg/Jacquesthecatinthelivingroom.PhotobyLaurenA.Little"
+    },
     {
       "id": "374133115d5c",
       "title": "becoming the woman you were always meant to be",
@@ -455,160 +961,6 @@
       "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-AI-UN-qzhp/13biz-AI-UN-qzhp-mediumSquareAt3X.jpg"
     },
     {
-      "id": "e5181558c6e1",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "date": "2026-12-13T21:51:05+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "c6e7c77e9e8a",
-      "title": "Ataque com drones mata seis militares na Colômbia",
-      "link": "https://exame.com/mundo/ataque-com-drones-mata-seis-militares-na-colombia/",
-      "summary": "Exército atribui ataque à guerrilha do Exército de Libertação Nacional (ELN); governo colombiano anunciou investimentos em sistemas de defesa contra drones",
-      "date": "2026-12-13T21:04:24+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "a2fbd98fe852",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-0a5",
-      "summary": "Reformation says goodbye to 2026 with Ciara Miller, Expedia takes Emily in Paris beyond the screen, and Hinge reframes early dating overthinking as an invitation to get curious.",
-      "date": "2026-12-13T20:34:22+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!bKuo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8ebb11c-5255-4236-a9a2-ac74ce903bb1_1557x921.jpeg"
-    },
-    {
-      "id": "946579c34c19",
-      "title": "The best apps to make new friends right now",
-      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "date": "2026-12-13T20:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "1090cedbd3ac",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk...",
-      "date": "2026-12-13T19:43:13+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "8f6de7f7bfe5",
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "date": "2026-12-13T19:33:17+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
-    },
-    {
-      "id": "97df790046c3",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "date": "2026-12-13T18:46:34+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "59deccf0113f",
-      "title": "Inmet alerta para tempestades em cinco estados e prevê risco máximo no RS",
-      "link": "https://exame.com/brasil/inmet-alerta-para-tempestades-em-cinco-estados-e-preve-risco-maximo-no-rs/",
-      "summary": "Instituto publicou três avisos meteorológicos que abrangem os estados da região Sul e áreas de São Paulo e Mato Grosso do Sul",
-      "date": "2026-12-13T18:44:09+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "8353ca31e24b",
-      "title": "Dino vota para início da escala 5x2 a partir de quarta-feira, 16",
-      "link": "https://exame.com/brasil/dino-vota-para-inicio-da-escala-5x2-a-partir-de-16-de-dezembro/",
-      "summary": "Relator propõe jornada diária de 8 horas e 24 minutos na ausência de acordo coletivo, sem pagamento de horas extras; julgamento no STF começa nesta segunda-feira, 14",
-      "date": "2026-12-13T17:51:51+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "b6072be44854",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "date": "2026-12-13T17:05:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "19ac82740fd7",
-      "title": "Novo chanceler de Israel chama situação em Gaza de tragédia",
-      "link": "https://exame.com/mundo/novo-chanceler-de-israel-chama-situacao-em-gaza-de-tragedia/",
-      "summary": "Yair Lapid critica a gestão diplomática de Benjamin Netanyahu, anuncia reaproximação com países europeus e descarta a criação de um Estado palestino nos próximos anos",
-      "date": "2026-12-13T17:04:56+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "198d6b741f8e",
-      "title": "Como mostrar extensões de arquivo no Windows 11",
-      "link": "https://exame.com/tecnologia/examelab/como-mostrar-extensoes-de-arquivo-no-windows-11/",
-      "summary": "Exibir .pdf, .jpg e .txt no Explorador de Arquivos ajuda a reconhecer o formato real de cada documento e mostra por que renomear não converte nada",
-      "date": "2026-12-13T17:01:31+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "7aea7ba46d42",
-      "title": "Lula embarca para o G20 e busca diálogo com Trump, Xi Jinping e Putin",
-      "link": "https://exame.com/brasil/lula-embarca-para-o-g20-e-busca-dialogo-com-trump-xi-jinping-e-putin/",
-      "summary": "Presidente terá reunião bilateral com Xi Jinping, encontro trilateral com Sheinbaum e Carney e conversa com sindicalistas americanos; divergências com Trump ameaçam declaração conjunta do G20",
-      "date": "2026-12-13T16:50:25+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "f29561dd20b3",
-      "title": "PF passa a exigir conta individual no gov.br para emissão de passaporte",
-      "link": "https://exame.com/brasil/pf-passa-a-exigir-conta-individual-no-gov-br-para-emissao-de-passaporte/",
-      "summary": "Nova regra entra em vigor em 14 de dezembro e também vale para crianças e adolescentes; integração à plataforma permitirá o preenchimento automático de parte dos dados dos solicitantes",
-      "date": "2026-12-13T16:48:51+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
       "id": "51d0f54d2cdf",
       "title": "I’m 30. If you feel lost in your 20s, read this.",
       "link": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
@@ -618,149 +970,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/70e1b28c-3d9b-4fab-a273-83787664ab7e_1920x1080.jpeg"
-    },
-    {
-      "id": "ec90e74ef9ae",
-      "title": "'Feito Pipa' conquista cinco prêmios no Festival de Havana",
-      "link": "https://exame.com/casual/feito-pipa-conquista-cinco-premios-no-festival-de-havana/",
-      "summary": "Produção já ultrapassou 200 mil espectadores nos cinemas nacionais e segue acumulando reconhecimento internacional",
-      "date": "2026-12-13T16:32:01+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "6d38866386c6",
-      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-      "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-      "summary": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-      "date": "2026-12-13T16:23:20+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "8e4be4b5d228",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "date": "2026-12-13T16:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
-    },
-    {
-      "id": "eb298acfbba5",
-      "title": "Trump recebe G20 em Miami com Putin por vídeo e jantar com Xi",
-      "link": "https://exame.com/mundo/trump-recebe-g20-em-miami-com-putin-por-video-e-jantar-com-xi/",
-      "summary": "Líderes mundiais chegam à Flórida para a cúpula no clube de golfe de Doral, com as guerras na Ucrânia e no Oriente Médio na agenda",
-      "date": "2026-12-13T15:50:11+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "67021308bfe9",
-      "title": "Everything You’ve Missed In Marketing This Week",
-      "link": "https://becauseofmarketing.substack.com/p/everything-youve-missed-in-marketing",
-      "summary": "Barbour brings its signature tartan to the family dog, Blank Street & UGG collaborate with a bespoke cup sleeve and Pantene taps sister Alix and Ashtin Earle",
-      "date": "2026-12-13T15:39:01+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!OORh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F670e84cd-40a3-44a0-b38f-854eee1306bc_1280x720.png"
-    },
-    {
-      "id": "0e503beca3d7",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Swit...",
-      "date": "2026-12-13T15:34:23+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "cef1b3bc6fb7",
-      "title": "My favorite albums of 2026",
-      "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definite...",
-      "date": "2026-12-13T15:30:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "3ff25bd01484",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SE...",
-      "date": "2026-12-13T15:28:44+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "dd1b281b56f6",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "date": "2026-12-13T15:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "d6e152d4d015",
-      "title": "Boox’s Picco takes the tiny e-reader crown",
-      "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on...",
-      "date": "2026-12-13T15:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "536c455f3289",
-      "title": "Por que os EUA fecharam uma passagem na fronteira com o Canadá até 2028",
-      "link": "https://exame.com/mundo/por-que-os-eua-fecharam-uma-passagem-na-fronteira-com-o-canada-ate-2028/",
-      "summary": "Inaugurado em 1937, o complexo histórico de Alburg Springs, em Vermont, passará por obras de modernização. Durante o período, motoristas deverão utilizar três passagens alternativas na região",
-      "date": "2026-12-13T14:31:59+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "8e33a6aebbe1",
-      "title": "Why I’m returning the hottest cameras of the year",
-      "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-      "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo ...",
-      "date": "2026-12-13T14:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "0e4184ef33c8",
-      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-      "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Ba...",
-      "date": "2026-12-13T13:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "23f2042ed161",
@@ -794,72 +1003,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-jensen-lookalike-05-tkgf/12biz-jensen-lookalike-05-tkgf-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "id": "4ad22edeadde",
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-      "date": "2026-12-12T22:10:44+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2020/09/palantir-glitch1.jpg?resize=1200,674"
-    },
-    {
-      "id": "f53e18f374c7",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "date": "2026-12-12T20:50:56+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "40b11abf0b39",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-      "date": "2026-12-12T20:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "92ee99446934",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in t...",
-      "date": "2026-12-12T19:13:02+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "172c6c91de0c",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch...",
-      "date": "2026-12-12T18:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "ad1db5c672ff",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or rou...",
-      "date": "2026-12-12T17:24:57+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "b93c9f423d07",
@@ -884,28 +1027,6 @@
       "image": "https://static01.nyt.com/images/2026/12/04/multimedia/DC-AI-BALLISTICS-01-jwpv/DC-AI-BALLISTICS-01-jwpv-mediumSquareAt3X.jpg"
     },
     {
-      "id": "e4b7447d404d",
-      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-      "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-      "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-      "date": "2026-12-12T09:02:33+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "47ed76c642b7",
-      "title": "How Ralph Lauren Became The Unofficial Brand of Christmas",
-      "link": "https://becauseofmarketing.substack.com/p/how-ralph-lauren-became-the-unofficial",
-      "summary": "A Sloane Square Tradition Enters Its Second Year",
-      "date": "2026-12-12T09:02:09+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!hODK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f95a8c8-147b-4c87-9865-ded270390115_1280x720.png"
-    },
-    {
       "id": "8ff6f31120fa",
       "title": "NYC set to overhaul Amazon’s delivery network of subcontractors",
       "link": "https://www.morningbrew.com/stories/nyc-amazons-delivery-network-of-subcontractors?utm_source=&utm_medium=syndication&utm_campaign=feed",
@@ -926,28 +1047,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-11/image-9d523b80ff77558a798fa343390f70a8d160fefe-1500x1000-jpg/MBD-NetflixWorldCup-1226.jpg"
-    },
-    {
-      "id": "eac9aae9343b",
-      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-      "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-      "summary": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
-      "date": "2026-12-12T01:42:15+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-energy-permits-vjpb/11biz-energy-permits-vjpb-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "084f1c261c52",
-      "title": "Why Chronically Online Brands Are Winning.",
-      "link": "https://artofthebrand.substack.com/p/why-chronically-online-brands-are",
-      "summary": "The way to break through is to be a part of the conversation.",
-      "date": "2026-12-11T23:29:12+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!PugD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F989879bf-0945-4e6c-8611-75ca57c8cb96_1280x720.jpeg"
     },
     {
       "id": "76591a42427a",
@@ -994,17 +1093,6 @@
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/8a4f1f34-a59c-4631-91ca-19077eea608e/Maggie_Sellers_Reum.png"
     },
     {
-      "id": "9123a47bf770",
-      "title": "The Chips at the Center of Everything",
-      "link": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
-      "summary": "“What exactly is a microchip?”",
-      "date": "2026-12-11T12:56:05+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/11/podcasts/11hardfork-chips/11hardfork-chips-mediumSquareAt3X.jpg"
-    },
-    {
       "id": "d9005604f3f4",
       "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
       "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
@@ -1049,39 +1137,6 @@
       "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=235;0;234;0/https://storage.morningbrew.com/image/2026-12-10/image-ab9e664fcd174e6b42c04869e729dbaada7c52ba-4500x3000-jpg/GettyImages-2156947292.jpg"
     },
     {
-      "id": "9d255d275020",
-      "title": "JPMorgan plans giant pyramid tower for London HQ",
-      "link": "https://www.morningbrew.com/stories/jpmorgan-plans-giant-pyramid-tower-for-london-hq?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "The bank is moving closer to spending $3.9 billion on a new home in London.",
-      "date": "2026-12-11T06:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=104;0;103;0/https://storage.morningbrew.com/image/2026-12-10/image-38d9aee5a097a638e40902ecf7958380ab159c2d-1994x1329-jpg/MBD-JPMorganPyramid-1226.jpg"
-    },
-    {
-      "id": "52593ba3a3b7",
-      "title": "Consumer prices dropped last month, but…",
-      "link": "https://www.morningbrew.com/stories/consumer-prices-dropped-last-month-but?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "Gas prices are down and grocery costs are up.",
-      "date": "2026-12-11T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-08-12/image-ca8e3e53e30e49a8307b6fdf2b7896651fde3bc8-3000x2000-png/MBD_20260812_INFLATIONGAS_NI_01.png"
-    },
-    {
-      "id": "71e7a76fa1bf",
-      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-      "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-      "summary": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
-      "date": "2026-12-10T23:03:46+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-bhkp/10biz-huang-hearing-bhkp-mediumSquareAt3X.jpg"
-    },
-    {
       "id": "ef0fabaae352",
       "title": "Probabilistic vs. deterministic AI: Why AI answers change",
       "link": "https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai",
@@ -1091,17 +1146,6 @@
       "category_id": "marketing",
       "category_name": "Marketing",
       "image": "https://no-cache.hubspot.com/cta/default/53/07ca2318-c9e0-4b5d-bcba-95cec5cb4958.png"
-    },
-    {
-      "id": "3b1d0f71eec5",
-      "title": "Wrapped In Imagination",
-      "link": "https://becauseofmarketing.substack.com/p/wrapped-in-imagination",
-      "summary": "Inside Anthropologie’s Masterclass In Holiday Storytelling",
-      "date": "2026-12-10T11:24:42+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!d-Fv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73d9182c-4cd6-451e-a823-12475aed1baf_1280x720.png"
     },
     {
       "id": "bddfa41c4e62",
@@ -1124,50 +1168,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/44d0f276-86b2-4af5-b406-12934de18844/wateroai.png"
-    },
-    {
-      "id": "b7da7d96fd75",
-      "title": "Fed raises interest rates a quarter of a percentage point",
-      "link": "https://www.morningbrew.com/stories/fed-raises-interest-rates?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "And there’s more to come in the new year.",
-      "date": "2026-12-10T06:14:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-12-09/image-3b0fc423dadd4c0642dfcadfb96aa21ea3a811ae-3000x2000-jpg/MBD-FedHike-1226.jpg"
-    },
-    {
-      "id": "cca9f4e2e1ae",
-      "title": "Car companies are doing away with spare tires",
-      "link": "https://www.morningbrew.com/stories/car-companies-are-doing-away-with-spare-tires?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "To save money and improve fuel efficiency, once-standard donuts are becoming a luxury for drivers",
-      "date": "2026-12-10T05:03:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-09/image-b0ab47447189392da7488571f88163fcfe2a0285-1500x1000-jpg/MBD_12092026_SpareTire_01.jpg"
-    },
-    {
-      "id": "ac3f567cef38",
-      "title": "TikTok 1st to be fined under Aussie social media ban",
-      "link": "https://www.morningbrew.com/stories/tiktok-1st-fined-under-aussie-social-media-ban?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "Under-16s are reportedly still largely accessing all the major platforms.",
-      "date": "2026-12-10T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-01-12/image-850c65d5e3bd7e53f909f0daf4e7e173a03e9e3e-1500x1000-jpg/MBD_Editorial_Instagram_teenagers_GettyImages_EP_091724.jpg"
-    },
-    {
-      "id": "4fb6a8acd4df",
-      "title": "How Live Shopping Won Black Friday.",
-      "link": "https://artofthebrand.substack.com/p/how-live-shopping-won-black-friday",
-      "summary": "Why the deal stopped being the draw.",
-      "date": "2026-12-09T21:15:58+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!snky!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcddd0a00-5d51-415b-ad3c-19585717aa6a_1280x720.jpeg"
     },
     {
       "id": "052fbb009621",
@@ -1247,17 +1247,6 @@
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/20815db8-92b8-472a-b02d-ecae78cea083/Screenshot_2026-12-08_at_2.30.13_PM.png"
     },
     {
-      "id": "e1273a448bfc",
-      "title": "How to fix negative brand sentiment in AI: A playbook",
-      "link": "https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai",
-      "summary": "AI answer engines now describe your brand to buyers before they ever visit your site, and that description can be outdated, inaccurate, or negative.",
-      "date": "2026-12-08T14:55:01+00:00",
-      "source": "HubSpot Blog",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://no-cache.hubspot.com/cta/default/53/9dd5e54b-fbef-4dd0-bc44-1689feb1ea18.png"
-    },
-    {
       "id": "1f8c9593a9a9",
       "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
       "link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
@@ -1278,50 +1267,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b9c37d8b-175f-499f-a479-e9c76beb3534/header-collage-nolabels.png"
-    },
-    {
-      "id": "99d288126ed6",
-      "title": "NET-A-PORTER Sets The Stage For A Season Of Luxury",
-      "link": "https://becauseofmarketing.substack.com/p/net-a-porter-sets-the-stage-for-a",
-      "summary": "How The Luxury Retailer Is Shaping Desire Through Its Holiday Capsule",
-      "date": "2026-12-08T10:02:38+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!xpiN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0585d845-08b4-417f-a3c8-32ffc38b1047_1280x720.png"
-    },
-    {
-      "id": "6db69b83cbfe",
-      "title": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
-      "link": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
-      "summary": "Infidelity and threats to national security may have just been the start",
-      "date": "2026-12-08T06:28:03+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!bqmT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80f0abc6-c6b3-49c8-9e83-4bd0a2c721b0_1668x1708.jpeg"
-    },
-    {
-      "id": "1de8ace26c34",
-      "title": "AI agent integrations: How to connect, sync, and monitor",
-      "link": "https://blog.hubspot.com/marketing/ai-agent-integrations",
-      "summary": "A growing number of businesses are integrating AI agents into their operations. In fact, McKinsey found that 40% of respondents at organizations with $1 billion in annual revenue are scaling AI agents, up from 27% a year earlier.",
-      "date": "2026-12-07T16:00:02+00:00",
-      "source": "HubSpot Blog",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://no-cache.hubspot.com/cta/default/53/b173b371-487a-4b24-8d8d-508e4cff3779.png"
-    },
-    {
-      "id": "587cf1453759",
-      "title": "Keywords vs. prompts: Why they measure different things",
-      "link": "https://blog.hubspot.com/marketing/keywords-vs-prompts",
-      "summary": "In a 2025 Gartner survey of 365 U.S. consumers, 71% of respondents who changed their research habits because of generative AI also changed how they phrased search queries. Some used more specific terms, while others asked questions or used conversational language.",
-      "date": "2026-12-07T15:35:02+00:00",
-      "source": "HubSpot Blog",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://no-cache.hubspot.com/cta/default/53/07e52e2e-2c66-4776-81a2-d2fc00199367.png"
     },
     {
       "id": "d8033558ad5e",
@@ -1357,28 +1302,6 @@
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/8b1c80da-c597-40ce-a0c8-c8714f678793/IMG_7386.jpg"
     },
     {
-      "id": "2789687ae3df",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-6bc",
-      "summary": "Spotify launches Wrapped 2026, KFC brings the flavours of Arrakis to the real world, and Pantone unveils its Color of the Year 2027.",
-      "date": "2026-12-06T21:30:03+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!at5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48a5c3d6-6bff-401b-a4a7-10f5fac3e8cb_5000x3750.jpeg"
-    },
-    {
-      "id": "b61231f12c5a",
-      "title": "The Campaigns, Conversations and Ideas Shaping Marketing This Week",
-      "link": "https://becauseofmarketing.substack.com/p/the-campaigns-conversations-and-ideas",
-      "summary": "Spotify unveils a new iteration of Wrapped for 2026, Pantone reveals its Colour of the Year, and Meshki takes to the French Alps for a girls’ getaway.",
-      "date": "2026-12-06T17:30:49+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!1JgM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36a8ce6d-0bee-4555-a7fc-54e23b2e5832_1280x720.heic"
-    },
-    {
       "id": "682279981162",
       "title": "2026.49: Agent Questions",
       "link": "https://stratechery.com/2026/agent-questions/",
@@ -1410,17 +1333,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7e62374e-3dea-4ad8-839f-9fb81e20895b/Post-Quantum_Cryptography__A_Global_Tech_Alert.png"
-    },
-    {
-      "id": "e039e36f453f",
-      "title": "Jensen Huang’s timeline may be falling apart",
-      "link": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
-      "summary": "As I write this, Nvidia’s CEO Jensen Huang is testifying live in the US Senate. Senator Warren opened the proceedings by calling him a liar. Both parties are grilling him.",
-      "date": "2026-12-03T17:07:36+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!Pj04!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60863326-0210-4fb6-9bd0-b040204bb9e3_1025x864.png"
     },
     {
       "id": "feccc4902879",
@@ -1456,28 +1368,6 @@
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/958d3738-217b-464d-bdca-da89e1cb3c15/Screenshot_2026-12-02_at_11.19.40_AM.png"
     },
     {
-      "id": "e4812abb28d5",
-      "title": "Something appears to be rotten in the state of Nvidia",
-      "link": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
-      "summary": "The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon",
-      "date": "2026-12-02T16:44:23+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!Oa9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2c8dd14-953c-4543-9586-e097954ca818_1492x1063.jpeg"
-    },
-    {
-      "id": "f73427cdce21",
-      "title": "AWS re:Invent, Structural Security, Ergo",
-      "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-      "date": "2026-12-02T11:00:00+00:00",
-      "source": "Stratechery",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
-    },
-    {
       "id": "9887689dfdec",
       "title": "Amazon, the open-weight AI lab",
       "link": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
@@ -1487,28 +1377,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a5790d03-49bd-4ba8-ba7c-62b88f073641/Ergo.png"
-    },
-    {
-      "id": "d7ee4d21a440",
-      "title": "An Interview with Misha Kohli, Studio Mya Founder",
-      "link": "https://becauseofmarketing.substack.com/p/an-interview-with-misha-kohli-studio",
-      "summary": "From Kohli’s creative influences to the formative experiences that shaped Studio Mya",
-      "date": "2026-12-02T08:12:18+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!yyvy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4532e21f-a0a4-4d0a-8f9f-2181c48fe771_1200x628.png"
-    },
-    {
-      "id": "7e88552a49ab",
-      "title": "Generative AI’s “Total Addressable Profitable Market” remains low",
-      "link": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
-      "summary": "Tech stocks may be back up (to some degree), but profits aren’t",
-      "date": "2026-12-01T21:21:41+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Gh7SoG6Lm-U"
     },
     {
       "id": "6127dfabbd06",
@@ -1533,28 +1401,6 @@
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/d270a640-4d46-4850-8cac-d1afa4d67f13_2752x1548.jpeg"
     },
     {
-      "id": "6143b444f049",
-      "title": "The Brand That Made Olive Oil Cool Again",
-      "link": "https://becauseofmarketing.substack.com/p/the-brand-that-made-olive-oil-cool",
-      "summary": "How Graza turned an everyday essential into a cultural obsession",
-      "date": "2026-11-30T21:15:39+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!t6E5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e932468-55f1-4c49-8fcc-6a094bbc1934_1280x720.png"
-    },
-    {
-      "id": "99b7b0b4423c",
-      "title": "Encryption may be AI's next math target",
-      "link": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target",
-      "summary": "PLUS: Let Claude check and fix your code before it ships",
-      "date": "2026-11-30T11:00:00+00:00",
-      "source": "The Rundown AI",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ce82f1ee-aeeb-45ec-ba2a-d7ca8c99230e/Cryptography_Breach__Cracked_Digital_Lock.png"
-    },
-    {
       "id": "416fd7335d22",
       "title": "your reputation only takes seconds to destroy",
       "link": "https://hotsmartrich.com/p/your-reputation-only-takes-seconds-to-destroy",
@@ -1564,72 +1410,6 @@
       "category_id": "lifestyle",
       "category_name": "Lifestyle & Comportamento",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ab798778-26a2-4ec0-b92b-3cfcdcb960c2/Copy_of_Consumer_News_-_Hot_Smart_Rich_-_Maggie_Sellers_Reum_-_November_22_20261130_003218_0000.png"
-    },
-    {
-      "id": "e34b04533ed7",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-2c7",
-      "summary": "Amazon transforms Arnold Schwarzenegger into Santa Claus, Rhode makes its debut in the world of apparel, and O2 celebrates the Backstreet Boys’ return with a space-themed mission.",
-      "date": "2026-11-29T20:51:13+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!9n6C!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce618220-3467-4bae-a447-e35f21296b62_1920x1080.jpeg"
-    },
-    {
-      "id": "8a768276c7f1",
-      "title": "The Marketing Campaigns, Insights and Industry News This Week",
-      "link": "https://becauseofmarketing.substack.com/p/the-marketing-campaigns-insights-049",
-      "summary": "Brand’s prepare for the Macy’s Thanksgiving parade, Kith release their Kithmas Holiday Guide and Lululemon recruits a new CCO",
-      "date": "2026-11-29T17:38:29+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!e192!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58e5eb5e-a5c0-4608-99ff-2f936f5bc1f6_1280x720.heic"
-    },
-    {
-      "id": "4363c70b3cde",
-      "title": "How DWTS Is Staying Relevant With Creators.",
-      "link": "https://artofthebrand.substack.com/p/how-dwts-is-staying-relevant-with",
-      "summary": "How traditional media is evolving, and why it had to.",
-      "date": "2026-11-29T15:02:55+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!AIWP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F661eb5bd-2288-4918-90b8-6f788bac41b9_1280x720.jpeg"
-    },
-    {
-      "id": "c849e92cc0b4",
-      "title": "Should Skims Fire Nike?",
-      "link": "https://artofthebrand.substack.com/p/should-skims-fire-nike",
-      "summary": "The headlines have spoken after Nike's investor day. I'd argue they have it backward.",
-      "date": "2026-11-28T15:02:44+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!3ssD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4dabb90-b8d3-4a10-9651-14633b96caea_1280x720.jpeg"
-    },
-    {
-      "id": "1317b55ea537",
-      "title": "Gucci Just Cut Prices 30%. And The Customer Hasn't Come Back.",
-      "link": "https://artofthebrand.substack.com/p/gucci-just-cut-prices-30-and-the",
-      "summary": "The case study on answering a brand problem with a price decision.",
-      "date": "2026-11-27T21:11:48+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!Q9IG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5b1f807-7a8d-454b-98df-0e91d7c5052d_1280x720.jpeg"
-    },
-    {
-      "id": "c23565ce538e",
-      "title": "Rhode Just Launched A $148 Windbreaker. Is This The First Sign Of A Downfall?",
-      "link": "https://artofthebrand.substack.com/p/rhode-just-launched-a-148-windbreaker",
-      "summary": "The case study on the difference between a product line and merch.",
-      "date": "2026-11-25T19:50:10+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!l5fE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa419d195-5ae7-4e3f-a507-675fcc9e083c_1280x720.jpeg"
     },
     {
       "id": "9b8f2b593f9b",
@@ -1665,61 +1445,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!GDXw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85afb4ae-135c-4d9a-aae4-7d76a051ed6c_2160x1610.jpeg"
     },
     {
-      "id": "65613b5b2e6b",
-      "title": "BREAKING: Employees at OpenAI and Anthropic are panicking",
-      "link": "https://garymarcus.substack.com/p/breaking-employees-at-openai-and",
-      "summary": "And it’s not about stock prices",
-      "date": "2026-11-24T16:06:27+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/4b7f24e8-679d-4133-9d6f-2b5420fb0b3f_1580x1792.jpeg"
-    },
-    {
-      "id": "221bd2aff69b",
-      "title": "Breaking: When it comes to generative AI, the bump from rehiring Jensen doesn’t appear to be holding",
-      "link": "https://garymarcus.substack.com/p/breaking-when-it-comes-to-generative",
-      "summary": "And Anthropic has dropped below its IPO price",
-      "date": "2026-11-24T15:06:30+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!aL0S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8928e867-e0a8-4715-8444-46bffb2dce80_574x1128.jpeg"
-    },
-    {
-      "id": "8c5a14e1a827",
-      "title": "Could Jensengate take down the President?",
-      "link": "https://garymarcus.substack.com/p/could-jensengate-take-down-the-president",
-      "summary": "Some cynical speculations have already been confirmed, and you can bet your last dollar the incoming Congress is going to take an interest",
-      "date": "2026-11-23T18:46:14+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!twoK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2124898979632795648.jpg"
-    },
-    {
-      "id": "058c2bb8de63",
-      "title": "Bumble Just Rented Alix Earle's World.",
-      "link": "https://artofthebrand.substack.com/p/bumble-just-rented-alix-earles-world",
-      "summary": "The campaign is winning the internet. The question is whether it is strategic.",
-      "date": "2026-11-23T17:41:17+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!CnoO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f5519de-765b-4852-9f85-ce59363a96dd_1280x720.jpeg"
-    },
-    {
-      "id": "d8b8bb98c30b",
-      "title": "Breaking: Jensen is back. And the market is way up. But things will never be the same.",
-      "link": "https://garymarcus.substack.com/p/breaking-jensen-is-back-and-the-market",
-      "summary": "In lieu of writing about the stunning news, here’s a 5 minute guest appearance that I just did on CNN International.",
-      "date": "2026-11-23T16:38:04+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!a6lM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa943f98c-0ff6-473f-b2e7-ecb32640b160_1622x1023.png"
-    },
-    {
       "id": "88a26b6b5c17",
       "title": "The Internet Has Missed The Point",
       "link": "https://hotsmartrich.com/p/the-internet-has-missed-the-point",
@@ -1740,50 +1465,6 @@
       "category_id": "lifestyle",
       "category_name": "Lifestyle & Comportamento",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7e5a98e6-58cc-4873-9df0-f11deb548672/Consumer_News_-_Hot_Smart_Rich_-_Maggie_Sellers_Reum_-_November_22_20261123_040515_0000.jpg"
-    },
-    {
-      "id": "0bbd2060abbb",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-844",
-      "summary": "Coca-Cola brings back the magic of the holidays, Touchland and Starbucks unveil a collectible collaboration, and Bumble teams up with Alix Earle.",
-      "date": "2026-11-22T19:40:38+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!-cw_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a764127-461d-4768-8ddf-57e1157cb53f_1179x1451.jpeg"
-    },
-    {
-      "id": "d662dff8ad9b",
-      "title": "Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?",
-      "link": "https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann",
-      "summary": "And why isn‘t it immediately rescuing the market?",
-      "date": "2026-11-22T18:37:02+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!-jYB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51fdd6f6-b68f-4d5b-82a3-377334dbad28_1473x646.png"
-    },
-    {
-      "id": "a0bd0697a766",
-      "title": "The Marketing Campaigns, Insights and Industry News This Week",
-      "link": "https://becauseofmarketing.substack.com/p/the-marketing-campaigns-insights-d51",
-      "summary": "Brand’s show up for Black Friday, McDonald’s tap Home Alone star for their festive spot, and Levi’s release their first ever balloonicle for the Macy’s thanksgiving parade",
-      "date": "2026-11-22T16:20:06+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!5vbf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a4c9343-0315-4545-959c-2492cd4704e6_1280x720.heic"
-    },
-    {
-      "id": "0d7576b93e14",
-      "title": "Breaking: Anthropic stock is crashing, and AI stocks have lost over 50% in 5 months.",
-      "link": "https://garymarcus.substack.com/p/breaking-anthropic-stock-is-crashing",
-      "summary": "Anthropic, which dropped steadily after its opening yesterday, is set to drop nearly 10% more at the opening bell.",
-      "date": "2026-11-20T14:20:06+00:00",
-      "source": "Gary Marcus",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://substackcdn.com/image/fetch/$s_!E_uA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c34e0bf-d490-4c62-aaa8-ec292cec8041_1757x988.png"
     },
     {
       "id": "dbde8c391f41",
@@ -1808,72 +1489,6 @@
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a8abebab-c081-4c39-a5a8-3755fe520e3e/HSR_MargaritaNazarenko.png"
     },
     {
-      "id": "73cb5a578336",
-      "title": "Caitlin Clark Breaks Retail Records.",
-      "link": "https://artofthebrand.substack.com/p/caitlin-clark-breaks-retail-records",
-      "summary": "The case study on what happens when retailers stop renting brands and start building worlds.",
-      "date": "2026-11-17T16:58:16+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!c5Qz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d7dd074-760f-418f-a19d-cbb806850796_1280x720.jpeg"
-    },
-    {
-      "id": "b8b6bbeb73b1",
-      "title": "Why Cardi B Is Avoiding Sephora.",
-      "link": "https://artofthebrand.substack.com/p/why-cardi-b-is-avoiding-sephora",
-      "summary": "The case study on why your channel decides your price.",
-      "date": "2026-11-16T17:49:40+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!Eh85!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F974789f7-a45a-4073-a9f2-1645107ce6a2_1280x720.jpeg"
-    },
-    {
-      "id": "7d0609832453",
-      "title": "The Marketing Campaigns, Insights and Industry News This Week",
-      "link": "https://becauseofmarketing.substack.com/p/the-marketing-campaigns-insights-f77",
-      "summary": "Quince tap David Schwimmer’s iconic red sweater, Tods Groups Creative Director exits, and 818 Tequila bears the naked truth",
-      "date": "2026-11-15T18:03:10+00:00",
-      "source": "Because of Marketing",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!CEPx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ec7c26f-570e-44a0-8f5a-c6ef274075e1_1600x899.heic"
-    },
-    {
-      "id": "c0756d4e2b9e",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-98d",
-      "summary": "poppi dresses Rob Rausch as Santa Claus, Johnnie Walker tells Sabrina Carpenter’s Keep Walking story and Maybelline rewrites its “Maybe” with Miley Cyrus.",
-      "date": "2026-11-15T17:06:18+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!COvf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17d17768-4657-483a-ad60-5cdc4119da8b_2115x1350.png"
-    },
-    {
-      "id": "6cf5abb81ab4",
-      "title": "American Eagle’s Most Criticized Campaign Brought In 790,000 New Customers.",
-      "link": "https://artofthebrand.substack.com/p/american-eagles-most-criticized-campaign",
-      "summary": "The case study on what a campaign can fix, and what it cannot.",
-      "date": "2026-11-13T22:18:15+00:00",
-      "source": "Art of the Brand",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!nA1O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb033f3bb-d076-47b8-b75e-956bc6e8fc72_1280x720.jpeg"
-    },
-    {
-      "id": "fa71820b5151",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-94a",
-      "summary": "Gap celebrates the power of music and human connection, Calvin Klein puts Jude Bellingham in the spotlight, and Gucci kicks off the holiday season with Mariah Carey.",
-      "date": "2026-11-08T15:35:32+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!aTSL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8dcad13-f50a-4197-bd33-1b25fec294e4_3000x1726.jpeg"
-    },
-    {
       "id": "2591c18c8a01",
       "title": "The most lucrative AI business to start in 2027",
       "link": "https://letters.thedankoe.com/p/the-most-lucrative-ai-business-to",
@@ -1896,17 +1511,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!U6AC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f2550de-5513-4f6a-a2fc-2bcd4691b08d_2312x1608.jpeg"
     },
     {
-      "id": "a7c4adddde2a",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-f47",
-      "summary": "KHY captures the allure of Los Angeles nights with Kylie Jenner, Sephora embraces Seth Rogen’s humor, and Rare Beauty reunites Selena Gomez and Demi Lovato.",
-      "date": "2026-11-01T18:28:34+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!m_3A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e09cae4-1d4a-4ec6-bbe3-3ca1310f1bc0_3461x2581.jpeg"
-    },
-    {
       "id": "fccae8317a83",
       "title": "Production is changing & creative directing ads for any business",
       "link": "https://www.hyperstudios.us/p/production-is-changing-and-creative",
@@ -1916,28 +1520,6 @@
       "category_id": "marketing",
       "category_name": "Marketing",
       "image": "https://substackcdn.com/image/fetch/$s_!Uuzo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a48dbc6-61e6-46c3-9295-482112759a24_1456x1080.heic"
-    },
-    {
-      "id": "840553e180d9",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-6db",
-      "summary": "Cymbiotika teams up with Amelia Gray to spotlight the science of beauty, Victoria’s Secret brings its icons back to the runway, and J.Crew adds a touch of humor to suiting.",
-      "date": "2026-10-25T17:26:12+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!xY9y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe99ccc2-8d6b-4be7-9b2c-63a44330c40b_2115x1221.png"
-    },
-    {
-      "id": "e3cdf73fe914",
-      "title": "Victoria’s Secret and the delicate balance between nostalgia and rebranding",
-      "link": "https://thebrandwaves.substack.com/p/victorias-secret-and-the-delicate",
-      "summary": "How a brand that lost cultural relevance is rebuilding its identity by reclaiming what once made it iconic to drive future growth.",
-      "date": "2026-10-22T19:58:43+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!3Otu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F089c6a8b-0596-43d7-84b8-6fd4d5c46242_2500x1667.webp"
     },
     {
       "id": "737849bbc4b6",
@@ -1960,17 +1542,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/0cef210d-e94e-410d-87ac-638d74556b30_1920x1080.jpeg"
-    },
-    {
-      "id": "094c4531edd8",
-      "title": "Brand Waves This Week",
-      "link": "https://thebrandwaves.substack.com/p/brand-waves-this-week-912",
-      "summary": "Adanola and Hailey Bieber reimagine ballet, Gymshark brings Megan Thee Stallion to the gym, and McDonald’s transforms a drink carrier into a bag.",
-      "date": "2026-10-18T19:10:18+00:00",
-      "source": "The Brand Waves",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!rJ6U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a2650e9-612c-4504-8825-84e0e98db3a7_6410x4305.jpeg"
     },
     {
       "id": "1d4be9b7edd7",
@@ -2059,17 +1630,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/488ffc38-26aa-4bcd-88dd-1ba206b5af09_2912x1632.png"
-    },
-    {
-      "id": "08ebc4b97382",
-      "title": "You have no competition",
-      "link": "https://www.hyperstudios.us/p/you-have-no-competition",
-      "summary": "A playbook for operators",
-      "date": "2026-08-24T14:48:30+00:00",
-      "source": "Hyper Studios",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://substackcdn.com/image/fetch/$s_!J_5a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13cfe744-459a-4124-9830-840bdeb08608_1280x823.heic"
     },
     {
       "id": "e04f086385e6",
