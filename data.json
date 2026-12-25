@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:58:53.413579+00:00",
+  "generated_at": "2026-12-25T16:59:30.792887+00:00",
   "total_articles": 110,
   "categories": [
     {
@@ -33,405 +33,216 @@
   ],
   "featured": [
     {
-      "id": "f90819122995",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "date": "2026-12-24T16:38:02+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140"
+      "id": "41acfe22cc88",
+      "title": "'Rauls': série brasileira entra na lista das melhores produções internacionais de 2026 da Variety",
+      "link": "https://exame.com/pop/rauls-serie-brasileira-entra-na-lista-das-melhores-producoes-internacionais-de-2026-da-variety/",
+      "summary": "Lançada há menos de um mês, a produção já teve uma segunda temporada confirmada e alcançou o primeiro lugar no ranking mundial de séries em língua não inglesa da Netflix",
+      "date": "2026-12-25T13:47:07+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/17979563846b2aa320411f2_1797956384_3x2_lg.jpg"
     },
     {
-      "id": "16082a7ca6e9",
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "date": "2026-12-24T16:01:28+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
+      "id": "0e57da017a8f",
+      "title": "Varejo: o que os dados de dezembro podem ensinar para janeiro",
+      "link": "https://exame.com/bussola/como-transformar-dados-de-dezembro-em-eficiencia-operacional-no-varejo-em-janeiro/",
+      "summary": "Aumento de pedidos em dezembro testa estoque, logística e atendimento; veja como transformar dados operacionais em melhorias antes de janeiro",
+      "date": "2026-12-25T13:00:24+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "2cade3431fec",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "date": "2026-12-24T15:40:17+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200"
-    },
-    {
-      "id": "b76fc94599d4",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-...",
-      "date": "2026-12-24T15:30:00+00:00",
+      "id": "3acbcabe9634",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famousl...",
+      "date": "2026-12-25T13:00:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "a8a79316e7b5",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "date": "2026-12-24T15:00:00+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
+      "id": "cf613ef8e3a3",
+      "title": "'Bridgerton': Netflix divulga data de estreia e teaser da 5ª temporada; veja",
+      "link": "https://exame.com/pop/bridgerton-netflix-divulga-data-de-estreia-e-teaser-da-5a-temporada-veja/",
+      "summary": "Quinta temporada terá Francesca Stirling (Hannah Dodd) como protagonista",
+      "date": "2026-12-25T12:11:40+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "b6bb9643ecef",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
-      "date": "2026-12-24T13:45:26+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": null
+      "id": "f1e05e50ba12",
+      "title": "Você anda mais rápido que todo mundo na rua? Esse hábito virou tendência no TikTok",
+      "link": "https://exame.com/casual/voce-anda-mais-rapido-que-todo-mundo-na-rua-esse-habito-virou-tendencia-no-tiktok/",
+      "summary": "Criadores filmam o caminho por estações lotadas de Nova York, Londres e Singapura com narração de transmissão esportiva, e a brincadeira se espalhou pelo TikTok em poucos dias",
+      "date": "2026-12-25T12:09:52+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/Competitive-Walking.jpg"
+    },
+    {
+      "id": "b644febc4017",
+      "title": "Da proteção solar ao visual retrô: o que levar na mala de verão",
+      "link": "https://exame.com/casual/o-que-levar-na-mala-de-verao/",
+      "summary": "Produtos de proteção para pele e cabelos em tamanho necessário e óculos com design inspirado nos anos 1960 aos 1990 para a temporada",
+      "date": "2026-12-25T12:03:38+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/EX1294_Verao7.jpg"
     }
   ],
   "articles": [
     {
-      "id": "2cc6027953a3",
-      "title": "Governo apresenta plano de combate ao calor extremo no Brasil; veja medidas",
-      "link": "https://exame.com/esg/governo-apresenta-plano-de-combate-ao-calor-extremo-no-brasil-veja-medidas/",
-      "summary": "Estratégia prevê ampliação da arborização urbana, adaptação de escolas e hospitais e criação de protocolos de emergência até 2035",
-      "date": "2026-12-24T13:37:15+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "f969e97283c9",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A va...",
-      "date": "2026-12-24T13:08:03+00:00",
+      "id": "e20a3be1c194",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "date": "2026-12-25T12:00:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "92f0b5895c2b",
-      "title": "Covid-19 avança, e mais de 95% dos idosos e gestantes estão com vacina atrasada",
-      "link": "https://exame.com/saude/covid-19-avanca-e-mais-de-95-dos-idosos-e-gestantes-estao-com-vacina-atrasada/",
-      "summary": "Casos da doença crescem em 23 unidades da Federação às vésperas do Natal; mais de 90% das crianças menores de dois anos não tomaram nenhuma dose",
-      "date": "2026-12-24T13:01:26+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "d049eabf7e40",
-      "title": "Como evitar brigas com os parentes durante as festas de Natal",
-      "link": "https://exame.com/bussola/como-evitar-brigas-com-os-parentes-durante-as-festas-de-natal/",
-      "summary": "Especialista explica como substituir o pensamento binário por diálogo e lidar com divergências políticas e familiares durante as festas de fim de ano",
-      "date": "2026-12-24T13:00:21+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "0cd29fc17afa",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For i...",
-      "date": "2026-12-24T13:00:00+00:00",
+      "id": "eaaaa059a5e4",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breeze...",
+      "date": "2026-12-25T12:00:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "8a9464eb1e4c",
-      "title": "Nasa divulga 'árvore de Natal' formada por estrelas na Via Láctea",
-      "link": "https://exame.com/ciencia/nasa-divulga-arvore-de-natal-formada-por-estrelas-na-via-lactea/",
-      "summary": "Aglomerado localizado na constelação de Monoceros reúne estrelas jovens que lembram as luzes de uma decoração natalina",
-      "date": "2026-12-24T12:46:51+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "0fd1e22a0463",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to...",
-      "date": "2026-12-24T12:34:55+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "05a56cc7e354",
-      "title": "A geopolítica e o tráfico por trás do sal rosa do Himalaia",
-      "link": "https://exame.com/mundo/a-geopolitica-e-o-trafico-por-tras-do-sal-rosa-do-himalaia/",
-      "summary": "Extraído no Paquistão, tempero movimenta mais de US$ 900 milhões no mundo e alimenta uma rede de comércio ilegal entre duas potências nucleares",
-      "date": "2026-12-24T12:32:58+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "9deedffff44a",
-      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-      "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-      "date": "2026-12-24T12:27:23+00:00",
+      "id": "1a6959be6667",
+      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+      "link": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+      "date": "2026-12-25T11:58:54+00:00",
       "source": "NYT Artificial Intelligence",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg"
+      "image": null
     },
     {
-      "id": "d5f7b768ac64",
-      "title": "Notas de dinheiro vão deixar de valer? Entenda novo projeto de lei",
-      "link": "https://exame.com/brasil/notas-de-dinheiro-vao-deixar-de-valer-entenda-novo-projeto-de-lei/",
-      "summary": "Projeto estabelece período de transição de aproximadamente três anos e mantém em circulação notas de até R$ 20 e moedas",
-      "date": "2026-12-24T12:18:35+00:00",
+      "id": "c8ce5cb87e5a",
+      "title": "Karl-Anthony Towns aceita US$ 56 milhões a menos para renovar com o Knicks",
+      "link": "https://exame.com/esporte/karl-anthony-towns-aceita-us-56-milhoes-a-menos-para-renovar-com-o-knicks/",
+      "summary": "Novo contrato de US$ 220 milhões garante a permanência do pivô até 2031 e ajuda a franquia a preservar o elenco campeão da NBA em 2026",
+      "date": "2026-12-25T11:48:55+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "916ba97a03b9",
-      "title": "Quando chega a próxima frente fria? Veja quando o calor deve dar trégua",
-      "link": "https://exame.com/brasil/quando-chega-a-proxima-frente-fria-veja-quando-o-calor-deve-dar-tregua/",
-      "summary": "Previsões indicam redução das temperaturas no Sul após o Natal; mudança mais abrangente poderá ocorrer a partir de 4 de janeiro",
-      "date": "2026-12-24T12:14:48+00:00",
+      "id": "0153764f03ee",
+      "title": "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+      "link": "https://exame.com/mundo/trump-vai-sancionar-projeto-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/",
+      "summary": "Proposta, aprovada por unanimidade nas duas casas do Congresso americano, provocou reação de Pequim, que ameaçou adotar medidas de retaliação caso a legislação entre em vigor",
+      "date": "2026-12-25T11:13:30+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "f0b5f040fce7",
-      "title": "Menos esportivos, mais joias: os novos códigos da relojoaria de luxo",
-      "link": "https://exame.com/casual/menos-esportivos-mais-joias-os-novos-codigos-da-relojoaria-de-luxo/",
-      "summary": "Depois de uma década dominada por mergulhadores e pulseiras integradas, marcas como Piaget, Toledano & Chan e Anoma apostam em mostradores minerais, no ouro dos anos 1970 e em formas tiradas da arquitetura e do mobiliário",
-      "date": "2026-12-24T12:10:02+00:00",
+      "id": "8037a5d91ecb",
+      "title": "O que aconteceu com o shopping na China que tem 350 lojas e zero clientes",
+      "link": "https://exame.com/mercado-imobiliario/operadora-shopping-chines-350-lojas-zero-clientes-receita-cai-25/",
+      "summary": "Prédio que ficou anos abandonado em Hangzhou virou estúdio de lives, mas operadora ainda perde receita",
+      "date": "2026-12-25T11:00:32+00:00",
       "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": null
     },
     {
-      "id": "a4bf4b5e8656",
-      "title": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, hav...",
-      "date": "2026-12-24T12:00:00+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "6a1c8067750f",
-      "title": "Um simples hábito na cozinha está associado a risco até 67% menor de demência",
-      "link": "https://exame.com/ciencia/um-simples-habito-na-cozinha-esta-associado-a-risco-ate-67-menor-de-demencia/",
-      "summary": "Pesquisa japonesa identificou uma associação mais forte entre idosos com pouca habilidade culinária e indicou possíveis benefícios para a saúde cerebral",
-      "date": "2026-12-24T12:00:00+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "1500a3be1659",
-      "title": "China e EUA mantêm tarifas congeladas até julho de 2027",
-      "link": "https://exame.com/mundo/china-e-eua-mantem-tarifas-congeladas-ate-julho-de-2027/",
-      "summary": "Acordo mantém tarifas nos níveis atuais até 10 de julho de 2027, mas novas restrições à exportação de semicondutores podem elevar as tensões",
-      "date": "2026-12-24T11:58:33+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "ecdbfbc8d0a2",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other com...",
-      "date": "2026-12-24T11:27:03+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975"
-    },
-    {
-      "id": "b0b73f14962b",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" ...",
-      "date": "2026-12-24T10:50:37+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "550bca66b63d",
-      "title": "Have You Found These Features in Your Phone’s Web Browser?",
-      "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
-      "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
-      "date": "2026-12-24T10:02:22+00:00",
+      "id": "6c2c38f01f44",
+      "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+      "link": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+      "summary": "“You shouldn’t overbeat scrambled eggs.”",
+      "date": "2026-12-25T11:00:16+00:00",
       "source": "NYT Artificial Intelligence",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/31/technology/personaltech/31BIZ-TECHTIP-TOP/23BIZ-TECHTIP-TOP-mediumSquareAt3X.jpg"
+      "image": "https://static01.nyt.com/images/2026/10/23/podcasts/23hardfork-billy-evans-holmes/23hardfork-billy-evans-holmes-mediumSquareAt3X.jpg"
     },
     {
-      "id": "3f745560df53",
-      "title": "Expensive new Harry Potter series debuts on Christmas Day",
-      "link": "https://www.morningbrew.com/stories/expensive-new-harry-potter-series-debuts?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "This could be the most expensive investment into the franchise yet.",
-      "date": "2026-12-24T06:14:00+00:00",
-      "source": "Morning Brew",
+      "id": "9850925bad98",
+      "title": "Voz de parente pedindo dinheiro? Como se proteger dos golpes com IA",
+      "link": "https://exame.com/tecnologia/examelab/voz-de-parente-pedindo-dinheiro-como-se-proteger-dos-golpes-com-ia/",
+      "summary": "Uma voz familiar e um pedido urgente não provam quem está ligando. Veja como confirmar a identidade por outro canal e o que fazer se já transferiu dinheiro.",
+      "date": "2026-12-25T11:00:06+00:00",
+      "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=0;6;0;6/https://storage.morningbrew.com/image/2026-12-23/image-8b89060640ca30f5667a58c8e4921168cd6e7990-600x331-png/HarryPotterimage_take2.png"
+      "image": null
     },
     {
-      "id": "6fc2042b42dd",
-      "title": "Walmart billionaires are bringing the NBA to Vegas",
-      "link": "https://www.morningbrew.com/stories/walmart-billionaires-are-bringing-the-nba-to-vegas?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "The league begins the expansion process by adding a team in Sin City",
-      "date": "2026-12-24T05:08:00+00:00",
-      "source": "Morning Brew",
+      "id": "740bed9a4a8b",
+      "title": "Itaú renova patrocínio do Tiny Desk Brasil, que terá 30 episódios em 2027",
+      "link": "https://exame.com/marketing/itau-renova-patrocinio-do-tiny-desk-brasil-que-tera-30-episodios-em-2027/",
+      "summary": "Por meio da plataforma Itaú Live, banco segue como parceiro do projeto no próximo ano, com apresentações previstas entre fevereiro e novembro",
+      "date": "2026-12-25T10:46:04+00:00",
+      "source": "Exame",
       "category_id": "negocios",
       "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=276;0;276;0/https://storage.morningbrew.com/image/2026-12-23/image-f75154c37d20594a87b88ea898fcb95eca0aaf2d-3733x2652-jpg/GettyImages-2247517147.jpg"
+      "image": null
     },
     {
-      "id": "e5b6dedaea42",
-      "title": "Anthropic can’t keep up with its AI agents’ lies, study says",
-      "link": "https://www.morningbrew.com/stories/anthropic-cant-keep-up-with-its-ai-agents-lies-study-says?utm_source=&utm_medium=syndication&utm_campaign=feed",
-      "summary": "The AI giant's agents have been misbehaving.",
-      "date": "2026-12-24T05:01:00+00:00",
-      "source": "Morning Brew",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=249;0;247;0/https://storage.morningbrew.com/image/2026-04-17/image-7bf0e4f3fffd60ae06a0f2eafab6008277c9ad72-4752x3169-jpg/GettyImages-2235057703.jpg"
-    },
-    {
-      "id": "e4f811807d29",
-      "title": "Season’s Greetings! With an Assist From A.I.",
-      "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
-      "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
-      "date": "2026-12-24T04:48:44+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23AI-HOLIDAY-CARD-pwql/23AI-HOLIDAY-CARD-pwql-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "f00e815e100c",
-      "title": "How campaign management improves marketing ROI",
-      "link": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi",
-      "summary": "When leadership asks which marketing campaigns deserve more funding, marketers need to account for more than clicks and leads. They need to know what each campaign costs and what it contributes to the business. Campaign management helps improve marketing ROI by connecting campaign objectives and ...",
-      "date": "2026-12-24T01:35:02+00:00",
-      "source": "HubSpot Blog",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://no-cache.hubspot.com/cta/default/53/b9960dd8-68b8-4caa-8a08-d3f7b7c3406e.png"
-    },
-    {
-      "id": "2905e7fba928",
-      "title": "Streamline marketing operations workflows in HubSpot",
-      "link": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
-      "summary": "Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context needed to follow up.",
-      "date": "2026-12-24T01:15:01+00:00",
-      "source": "HubSpot Blog",
-      "category_id": "marketing",
-      "category_name": "Marketing",
-      "image": "https://no-cache.hubspot.com/cta/default/53/b9960dd8-68b8-4caa-8a08-d3f7b7c3406e.png"
-    },
-    {
-      "id": "8ea171492044",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "date": "2026-12-23T22:19:38+00:00",
+      "id": "87aa8103d558",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "date": "2026-12-24T22:32:42+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
     },
     {
-      "id": "fe32877e1351",
-      "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
-      "link": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
-      "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
-      "date": "2026-12-23T22:11:46+00:00",
+      "id": "37b599d96ebf",
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "date": "2026-12-24T19:09:46+00:00",
       "source": "NYT Artificial Intelligence",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-xbox2/23xp-xbox2-mediumSquareAt3X.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png"
     },
     {
-      "id": "509f69a36ef4",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving de...",
-      "date": "2026-12-23T21:40:44+00:00",
+      "id": "ef805159b17c",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septe...",
+      "date": "2026-12-24T18:00:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "6a85f11990f1",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to de...",
-      "date": "2026-12-23T21:09:22+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "c3f63cccf4c3",
-      "title": "How To Turn A YouTube Channel Into Millions",
-      "link": "https://hotsmartrich.com/p/how-to-turn-a-youtube-channel-into-millions",
-      "summary": "& What Most Creators Get Wrong with Tyler Chou",
-      "date": "2026-12-23T20:12:05+00:00",
-      "source": "Hot Smart Rich",
-      "category_id": "lifestyle",
-      "category_name": "Lifestyle & Comportamento",
-      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/83d070b8-86c1-466c-b09c-34148352ab8d/7X4A3247__1_.jpg"
-    },
-    {
-      "id": "2d26091cec53",
-      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
-      "link": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
-      "summary": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
-      "date": "2026-12-23T20:11:55+00:00",
+      "id": "562bc359533f",
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "date": "2026-12-24T17:40:31+00:00",
       "source": "NYT Artificial Intelligence",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/23/business/23techfix/23techfix-mediumSquareAt3X.jpg"
-    }
-  ],
-  "all_articles": [
+      "image": null
+    },
     {
       "id": "f90819122995",
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
@@ -441,7 +252,7 @@
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140"
+      "image": null
     },
     {
       "id": "16082a7ca6e9",
@@ -463,7 +274,7 @@
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200"
+      "image": null
     },
     {
       "id": "b76fc94599d4",
@@ -488,25 +299,14 @@
       "image": null
     },
     {
-      "id": "b6bb9643ecef",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "id": "1c27824b4f26",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "date": "2026-12-24T13:45:26+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": null
-    },
-    {
-      "id": "2cc6027953a3",
-      "title": "Governo apresenta plano de combate ao calor extremo no Brasil; veja medidas",
-      "link": "https://exame.com/esg/governo-apresenta-plano-de-combate-ao-calor-extremo-no-brasil-veja-medidas/",
-      "summary": "Estratégia prevê ampliação da arborização urbana, adaptação de escolas e hospitais e criação de protocolos de emergência até 2035",
-      "date": "2026-12-24T13:37:15+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
       "image": null
     },
     {
@@ -521,28 +321,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "92f0b5895c2b",
-      "title": "Covid-19 avança, e mais de 95% dos idosos e gestantes estão com vacina atrasada",
-      "link": "https://exame.com/saude/covid-19-avanca-e-mais-de-95-dos-idosos-e-gestantes-estao-com-vacina-atrasada/",
-      "summary": "Casos da doença crescem em 23 unidades da Federação às vésperas do Natal; mais de 90% das crianças menores de dois anos não tomaram nenhuma dose",
-      "date": "2026-12-24T13:01:26+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "d049eabf7e40",
-      "title": "Como evitar brigas com os parentes durante as festas de Natal",
-      "link": "https://exame.com/bussola/como-evitar-brigas-com-os-parentes-durante-as-festas-de-natal/",
-      "summary": "Especialista explica como substituir o pensamento binário por diálogo e lidar com divergências políticas e familiares durante as festas de fim de ano",
-      "date": "2026-12-24T13:00:21+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
       "id": "0cd29fc17afa",
       "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
       "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
@@ -552,17 +330,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "8a9464eb1e4c",
-      "title": "Nasa divulga 'árvore de Natal' formada por estrelas na Via Láctea",
-      "link": "https://exame.com/ciencia/nasa-divulga-arvore-de-natal-formada-por-estrelas-na-via-lactea/",
-      "summary": "Aglomerado localizado na constelação de Monoceros reúne estrelas jovens que lembram as luzes de uma decoração natalina",
-      "date": "2026-12-24T12:46:51+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
     },
     {
       "id": "0fd1e22a0463",
@@ -576,59 +343,15 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "05a56cc7e354",
-      "title": "A geopolítica e o tráfico por trás do sal rosa do Himalaia",
-      "link": "https://exame.com/mundo/a-geopolitica-e-o-trafico-por-tras-do-sal-rosa-do-himalaia/",
-      "summary": "Extraído no Paquistão, tempero movimenta mais de US$ 900 milhões no mundo e alimenta uma rede de comércio ilegal entre duas potências nucleares",
-      "date": "2026-12-24T12:32:58+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
       "id": "9deedffff44a",
       "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
       "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
       "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-      "date": "2026-12-24T12:27:23+00:00",
+      "date": "2026-12-24T12:27:24+00:00",
       "source": "NYT Artificial Intelligence",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "d5f7b768ac64",
-      "title": "Notas de dinheiro vão deixar de valer? Entenda novo projeto de lei",
-      "link": "https://exame.com/brasil/notas-de-dinheiro-vao-deixar-de-valer-entenda-novo-projeto-de-lei/",
-      "summary": "Projeto estabelece período de transição de aproximadamente três anos e mantém em circulação notas de até R$ 20 e moedas",
-      "date": "2026-12-24T12:18:35+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "916ba97a03b9",
-      "title": "Quando chega a próxima frente fria? Veja quando o calor deve dar trégua",
-      "link": "https://exame.com/brasil/quando-chega-a-proxima-frente-fria-veja-quando-o-calor-deve-dar-tregua/",
-      "summary": "Previsões indicam redução das temperaturas no Sul após o Natal; mudança mais abrangente poderá ocorrer a partir de 4 de janeiro",
-      "date": "2026-12-24T12:14:48+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "f0b5f040fce7",
-      "title": "Menos esportivos, mais joias: os novos códigos da relojoaria de luxo",
-      "link": "https://exame.com/casual/menos-esportivos-mais-joias-os-novos-codigos-da-relojoaria-de-luxo/",
-      "summary": "Depois de uma década dominada por mergulhadores e pulseiras integradas, marcas como Piaget, Toledano & Chan e Anoma apostam em mostradores minerais, no ouro dos anos 1970 e em formas tiradas da arquitetura e do mobiliário",
-      "date": "2026-12-24T12:10:02+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
     },
     {
       "id": "a4bf4b5e8656",
@@ -642,28 +365,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "6a1c8067750f",
-      "title": "Um simples hábito na cozinha está associado a risco até 67% menor de demência",
-      "link": "https://exame.com/ciencia/um-simples-habito-na-cozinha-esta-associado-a-risco-ate-67-menor-de-demencia/",
-      "summary": "Pesquisa japonesa identificou uma associação mais forte entre idosos com pouca habilidade culinária e indicou possíveis benefícios para a saúde cerebral",
-      "date": "2026-12-24T12:00:00+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
-      "id": "1500a3be1659",
-      "title": "China e EUA mantêm tarifas congeladas até julho de 2027",
-      "link": "https://exame.com/mundo/china-e-eua-mantem-tarifas-congeladas-ate-julho-de-2027/",
-      "summary": "Acordo mantém tarifas nos níveis atuais até 10 de julho de 2027, mas novas restrições à exportação de semicondutores podem elevar as tensões",
-      "date": "2026-12-24T11:58:33+00:00",
-      "source": "Exame",
-      "category_id": "negocios",
-      "category_name": "Negócios",
-      "image": null
-    },
-    {
       "id": "ecdbfbc8d0a2",
       "title": "The FCC is retroactively banning ‘DJI white-label’ products",
       "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
@@ -675,15 +376,402 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975"
     },
     {
-      "id": "b0b73f14962b",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" ...",
-      "date": "2026-12-24T10:50:37+00:00",
+      "id": "550bca66b63d",
+      "title": "Have You Found These Features in Your Phone’s Web Browser?",
+      "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+      "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+      "date": "2026-12-24T10:02:22+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/31/technology/personaltech/31BIZ-TECHTIP-TOP/23BIZ-TECHTIP-TOP-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "3f745560df53",
+      "title": "Expensive new Harry Potter series debuts on Christmas Day",
+      "link": "https://www.morningbrew.com/stories/expensive-new-harry-potter-series-debuts?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "This could be the most expensive investment into the franchise yet.",
+      "date": "2026-12-24T06:14:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=0;6;0;6/https://storage.morningbrew.com/image/2026-12-23/image-8b89060640ca30f5667a58c8e4921168cd6e7990-600x331-png/HarryPotterimage_take2.png"
+    },
+    {
+      "id": "6fc2042b42dd",
+      "title": "Walmart billionaires are bringing the NBA to Vegas",
+      "link": "https://www.morningbrew.com/stories/walmart-billionaires-are-bringing-the-nba-to-vegas?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "The league begins the expansion process by adding a team in Sin City",
+      "date": "2026-12-24T05:08:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=276;0;276;0/https://storage.morningbrew.com/image/2026-12-23/image-f75154c37d20594a87b88ea898fcb95eca0aaf2d-3733x2652-jpg/GettyImages-2247517147.jpg"
+    },
+    {
+      "id": "e5b6dedaea42",
+      "title": "Anthropic can’t keep up with its AI agents’ lies, study says",
+      "link": "https://www.morningbrew.com/stories/anthropic-cant-keep-up-with-its-ai-agents-lies-study-says?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "summary": "The AI giant's agents have been misbehaving.",
+      "date": "2026-12-24T05:01:00+00:00",
+      "source": "Morning Brew",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=249;0;247;0/https://storage.morningbrew.com/image/2026-04-17/image-7bf0e4f3fffd60ae06a0f2eafab6008277c9ad72-4752x3169-jpg/GettyImages-2235057703.jpg"
+    },
+    {
+      "id": "e4f811807d29",
+      "title": "Season’s Greetings! With an Assist From A.I.",
+      "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+      "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+      "date": "2026-12-24T04:48:44+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23AI-HOLIDAY-CARD-pwql/23AI-HOLIDAY-CARD-pwql-mediumSquareAt3X.jpg"
+    }
+  ],
+  "all_articles": [
+    {
+      "id": "41acfe22cc88",
+      "title": "'Rauls': série brasileira entra na lista das melhores produções internacionais de 2026 da Variety",
+      "link": "https://exame.com/pop/rauls-serie-brasileira-entra-na-lista-das-melhores-producoes-internacionais-de-2026-da-variety/",
+      "summary": "Lançada há menos de um mês, a produção já teve uma segunda temporada confirmada e alcançou o primeiro lugar no ranking mundial de séries em língua não inglesa da Netflix",
+      "date": "2026-12-25T13:47:07+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/17979563846b2aa320411f2_1797956384_3x2_lg.jpg"
+    },
+    {
+      "id": "0e57da017a8f",
+      "title": "Varejo: o que os dados de dezembro podem ensinar para janeiro",
+      "link": "https://exame.com/bussola/como-transformar-dados-de-dezembro-em-eficiencia-operacional-no-varejo-em-janeiro/",
+      "summary": "Aumento de pedidos em dezembro testa estoque, logística e atendimento; veja como transformar dados operacionais em melhorias antes de janeiro",
+      "date": "2026-12-25T13:00:24+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "3acbcabe9634",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famousl...",
+      "date": "2026-12-25T13:00:00+00:00",
       "source": "The Verge",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "cf613ef8e3a3",
+      "title": "'Bridgerton': Netflix divulga data de estreia e teaser da 5ª temporada; veja",
+      "link": "https://exame.com/pop/bridgerton-netflix-divulga-data-de-estreia-e-teaser-da-5a-temporada-veja/",
+      "summary": "Quinta temporada terá Francesca Stirling (Hannah Dodd) como protagonista",
+      "date": "2026-12-25T12:11:40+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "f1e05e50ba12",
+      "title": "Você anda mais rápido que todo mundo na rua? Esse hábito virou tendência no TikTok",
+      "link": "https://exame.com/casual/voce-anda-mais-rapido-que-todo-mundo-na-rua-esse-habito-virou-tendencia-no-tiktok/",
+      "summary": "Criadores filmam o caminho por estações lotadas de Nova York, Londres e Singapura com narração de transmissão esportiva, e a brincadeira se espalhou pelo TikTok em poucos dias",
+      "date": "2026-12-25T12:09:52+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/Competitive-Walking.jpg"
+    },
+    {
+      "id": "b644febc4017",
+      "title": "Da proteção solar ao visual retrô: o que levar na mala de verão",
+      "link": "https://exame.com/casual/o-que-levar-na-mala-de-verao/",
+      "summary": "Produtos de proteção para pele e cabelos em tamanho necessário e óculos com design inspirado nos anos 1960 aos 1990 para a temporada",
+      "date": "2026-12-25T12:03:38+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/EX1294_Verao7.jpg"
+    },
+    {
+      "id": "e20a3be1c194",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "date": "2026-12-25T12:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "eaaaa059a5e4",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breeze...",
+      "date": "2026-12-25T12:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "1a6959be6667",
+      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+      "link": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+      "date": "2026-12-25T11:58:54+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "c8ce5cb87e5a",
+      "title": "Karl-Anthony Towns aceita US$ 56 milhões a menos para renovar com o Knicks",
+      "link": "https://exame.com/esporte/karl-anthony-towns-aceita-us-56-milhoes-a-menos-para-renovar-com-o-knicks/",
+      "summary": "Novo contrato de US$ 220 milhões garante a permanência do pivô até 2031 e ajuda a franquia a preservar o elenco campeão da NBA em 2026",
+      "date": "2026-12-25T11:48:55+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "0153764f03ee",
+      "title": "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+      "link": "https://exame.com/mundo/trump-vai-sancionar-projeto-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/",
+      "summary": "Proposta, aprovada por unanimidade nas duas casas do Congresso americano, provocou reação de Pequim, que ameaçou adotar medidas de retaliação caso a legislação entre em vigor",
+      "date": "2026-12-25T11:13:30+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "8037a5d91ecb",
+      "title": "O que aconteceu com o shopping na China que tem 350 lojas e zero clientes",
+      "link": "https://exame.com/mercado-imobiliario/operadora-shopping-chines-350-lojas-zero-clientes-receita-cai-25/",
+      "summary": "Prédio que ficou anos abandonado em Hangzhou virou estúdio de lives, mas operadora ainda perde receita",
+      "date": "2026-12-25T11:00:32+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "6c2c38f01f44",
+      "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+      "link": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+      "summary": "“You shouldn’t overbeat scrambled eggs.”",
+      "date": "2026-12-25T11:00:16+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/10/23/podcasts/23hardfork-billy-evans-holmes/23hardfork-billy-evans-holmes-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "9850925bad98",
+      "title": "Voz de parente pedindo dinheiro? Como se proteger dos golpes com IA",
+      "link": "https://exame.com/tecnologia/examelab/voz-de-parente-pedindo-dinheiro-como-se-proteger-dos-golpes-com-ia/",
+      "summary": "Uma voz familiar e um pedido urgente não provam quem está ligando. Veja como confirmar a identidade por outro canal e o que fazer se já transferiu dinheiro.",
+      "date": "2026-12-25T11:00:06+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "740bed9a4a8b",
+      "title": "Itaú renova patrocínio do Tiny Desk Brasil, que terá 30 episódios em 2027",
+      "link": "https://exame.com/marketing/itau-renova-patrocinio-do-tiny-desk-brasil-que-tera-30-episodios-em-2027/",
+      "summary": "Por meio da plataforma Itaú Live, banco segue como parceiro do projeto no próximo ano, com apresentações previstas entre fevereiro e novembro",
+      "date": "2026-12-25T10:46:04+00:00",
+      "source": "Exame",
+      "category_id": "negocios",
+      "category_name": "Negócios",
+      "image": null
+    },
+    {
+      "id": "87aa8103d558",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "date": "2026-12-24T22:32:42+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "37b599d96ebf",
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "date": "2026-12-24T19:09:46+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png"
+    },
+    {
+      "id": "ef805159b17c",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septe...",
+      "date": "2026-12-24T18:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "562bc359533f",
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "date": "2026-12-24T17:40:31+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "f90819122995",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "date": "2026-12-24T16:38:02+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "16082a7ca6e9",
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "date": "2026-12-24T16:01:28+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "2cade3431fec",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "date": "2026-12-24T15:40:17+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "b76fc94599d4",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-...",
+      "date": "2026-12-24T15:30:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "a8a79316e7b5",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "date": "2026-12-24T15:00:00+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "1c27824b4f26",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "date": "2026-12-24T13:45:26+00:00",
+      "source": "TechCrunch",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": null
+    },
+    {
+      "id": "f969e97283c9",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A va...",
+      "date": "2026-12-24T13:08:03+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "0cd29fc17afa",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For i...",
+      "date": "2026-12-24T13:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "0fd1e22a0463",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to...",
+      "date": "2026-12-24T12:34:55+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "9deedffff44a",
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "date": "2026-12-24T12:27:24+00:00",
+      "source": "NYT Artificial Intelligence",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg"
+    },
+    {
+      "id": "a4bf4b5e8656",
+      "title": "The night sky is not your server farm",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, hav...",
+      "date": "2026-12-24T12:00:00+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "ecdbfbc8d0a2",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other com...",
+      "date": "2026-12-24T11:27:03+00:00",
+      "source": "The Verge",
+      "category_id": "tech-ia",
+      "category_name": "Tech & IA",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975"
     },
     {
       "id": "550bca66b63d",
@@ -783,28 +871,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-xbox2/23xp-xbox2-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "509f69a36ef4",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving de...",
-      "date": "2026-12-23T21:40:44+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "6a85f11990f1",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to de...",
-      "date": "2026-12-23T21:09:22+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "c3f63cccf4c3",
@@ -832,12 +898,12 @@
       "id": "6388ac69d0e5",
       "title": "Tesla delivers its first Cybercab to a private customer",
       "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "date": "2026-12-23T19:27:01+00:00",
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856"
+      "image": null
     },
     {
       "id": "3c3d7813c76b",
@@ -848,18 +914,7 @@
       "source": "TechCrunch",
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
-    },
-    {
-      "id": "b855935e9cd0",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 (...",
-      "date": "2026-12-23T18:47:35+00:00",
-      "source": "The Verge",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "image": null
     },
     {
       "id": "611222d90255",
@@ -871,39 +926,6 @@
       "category_id": "tech-ia",
       "category_name": "Tech & IA",
       "image": null
-    },
-    {
-      "id": "8cc347be157c",
-      "title": "The Chaos of Amazon Is Staring Right at Us",
-      "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
-      "summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
-      "date": "2026-12-23T17:20:31+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "6aed3410923c",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "date": "2026-12-23T16:43:29+00:00",
-      "source": "TechCrunch",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800"
-    },
-    {
-      "id": "f546845d2ea1",
-      "title": "Inside Elon Musk’s Relationship With Jensen Huang",
-      "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
-      "summary": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
-      "date": "2026-12-23T10:02:41+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-jensen-elon-02-qlhk/22biz-jensen-elon-02-qlhk-mediumSquareAt3X.jpg"
     },
     {
       "id": "a9f104a8c566",
@@ -948,28 +970,6 @@
       "category_id": "negocios",
       "category_name": "Negócios",
       "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-12-22/image-282027924e013371cff89f5773c9f3d1d4226d66-3000x2000-png/IMG_8267.png"
-    },
-    {
-      "id": "49b2f0908ff0",
-      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-      "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-      "date": "2026-12-23T01:11:17+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg"
-    },
-    {
-      "id": "27450184570f",
-      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-      "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "date": "2026-12-22T21:00:05+00:00",
-      "source": "NYT Artificial Intelligence",
-      "category_id": "tech-ia",
-      "category_name": "Tech & IA",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg"
     },
     {
       "id": "ae102711494d",
